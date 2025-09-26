@@ -1,0 +1,20 @@
+Exercici 3 Resum comandes 
+
+Fernanda Arias
+23/9/2025
+
+mkdir carpeta/ --> crea una carpeta anomenada carpeta/
+cd carpeta/ --> canvia el directori actual a carpeta/
+cat fitxer --> mostra el contingut del fitxer
+gedit fitxer & --> es per obrir el fitxer i treballar amb la terminal a la vegada de fons
+ls --> mostra una llista dels continguts d'un directori
+rm fitxer --> Esborrar un fitxer 
+git init --> permet inicialitzar un repositori git
+git clone --> es per fer una còpia del repositori
+git status --> per veure l'estat del arxiu, exemple: per veure si s'ha modificat 
+git add --> segueix el fitxer, es segueixen els canvis que es fan
+git commit --> Guardar (arxiu o directori) 
+git push --> serveix per pujar-ho a github 
+git pull --> el que està a github ho sincronitza amb la màquina virtual 
+cd/tmp --> carpeta temporal 
+git diff --> es veuen els canvis que s'han fet
