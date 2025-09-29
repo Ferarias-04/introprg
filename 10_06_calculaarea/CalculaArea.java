@@ -5,7 +5,7 @@
 public class CalculaArea {
     public static void main(String[] args) {
         System.out.println("Càlcul de l'àrea d'un cercle");
-        System.out.println("Introduïu el radi: ");
+        System.out.println("Introduïu el radi:");
         
         String linia = Entrada.readLine();
         
