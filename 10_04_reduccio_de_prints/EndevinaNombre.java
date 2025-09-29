@@ -4,7 +4,7 @@
      
      */
 
-      public class EndevinaNombre2 {
+      public class EndevinaNombre {
 
         public static void main(String[] args) {
 
