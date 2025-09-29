@@ -1,0 +1,27 @@
+Fernanda Arias 29/9/2025    
+Exercici 10_07 --> Posem noms a les variables 
+
+
+
+
+la teva talla de sabates --> tallaSabates
+
+
+la data del teu aniversari --> aniversari
+
+
+el teu nom --> nom
+
+
+el color de fons del teu escriptori --> colorFonsEscriptori
+
+
+si t'agrada o no el gust de la llimona --> tagradaGustLlimona
+
+
+la lletra de la teva cançó preferida --> lletraCançoPreferida
+
+
+la llista de pel·lícules i llibres que més t'han marcat --> peliculesLlibresImportants
+
+
