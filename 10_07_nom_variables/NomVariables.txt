@@ -19,9 +19,9 @@ el color de fons del teu escriptori --> colorFonsEscriptori
 si t'agrada o no el gust de la llimona --> tagradaGustLlimona
 
 
-la lletra de la teva cançó preferida --> lletraCançoPreferida
+la lletra de la teva cançó preferida --> lletraCansoPreferida
 
 
-la llista de pel·lícules i llibres que més t'han marcat --> peliculesLlibresImportants
+la llista de películes i llibres que més t'han marcat --> peliculesLlibresImportants
 
 
