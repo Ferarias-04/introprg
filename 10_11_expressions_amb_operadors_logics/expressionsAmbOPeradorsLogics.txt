@@ -1,30 +1,40 @@
 Fernanda Arias 30/9/2025
 Exercici 10_11 --> Fem expressions amb operadors lògics
 
+
+
 la Clara és més jove que tu
 
-
+ clara < jo
 
 la Clara i el Marc són més joves que tu
 
-
+(clara < jo) && (marc < jo)
 
 la Clara és més jove que tu i tu ets més jove que el Marc
 
-
+(clara < jo) && (jo < marc)
 
 la Clara no és més jove que el Marc
 
-
+!(clara < marc)  també es pot escriure  clara >= marc
 
 no és cert que el Marc sigui més jove que la Clara
 
-
+!(marc < clara)  o bé un altre manera  marc >= clara 
 
 Ni el Marc és més jove que la Clara ni tu ets més jove que el Marc
 
-
+!(marc < clara) && !(jo < marc)  altre forma de dir-ho  (marc >= clara) && (jo >= clara)
 
 Tu ets més gran que la Clara i el Marc junts o bé la Clara i el Marc tenen la mateixa edat
 
+jo > (clara + marc) || clara == marc
 
+La temperatura a Terrassa és més alta que a Barcelona i no és cert que sigui igual a la de Sitges
+
+(tempTerrassa > tempBarcelona) && !(tempTerrassa == tempSitges)
+
+La motxilla de l'Anna pesa menys que la del Lluis, però pesa més que la del Rafa
+
+(motxillaAnna < motxillaLluis) && (motxillaAnna > motxillaRafa) 
