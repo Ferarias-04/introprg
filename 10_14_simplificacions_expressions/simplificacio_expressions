@@ -1,0 +1,70 @@
+Fernanda Arias 1/10/2025
+Exercici 10_14 Simplificació d'expressions
+
+1. true && A, A
+
+true      A      true && A
+true     true       true
+true     false      false
+
+Si son equivalents. 
+
+2. A && A, A
+
+A      A      A&&A
+true   true    true
+false  false   false
+
+Si son equivalents.
+
+3. A || false, A
+
+A      false      A || false
+true   false        true
+false  false        false
+
+si son equivalents.
+
+4. A || A, A
+
+A          A || A
+true        true
+false       false
+
+si son equivalents. 
+
+5. A && false, false
+
+A      false      A && false
+true   false        false
+false  false        false
+
+si son equivalents.
+
+6. A || true, true
+
+A      true      A || true
+true   true         true
+false  true         true
+
+si son equivalents. 
+
+7. ! (A && B), !A || !B
+
+A      B      A&&B      !(A&&B)      !A      !B      !A || !B
+true  true    true       false       false   false      false
+true  false   false      true        false   true       true
+false true    false      true        true    false      true
+false false   false      true        true    true       true
+
+si son equivalents.
+
+8. ! (A || B), !A && !B
+
+A      B      A || B      ! (A || B)      !A      !B      !A && !B   
+true  true     true          false        false   false     false
+true  false    true          false        false   true      false
+false true     true          false        true    false     false
+false false    false         true         true    true      true
+
+si son equivalents.
