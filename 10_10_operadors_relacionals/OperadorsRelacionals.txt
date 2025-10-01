@@ -23,7 +23,7 @@ l'any que ve seràs major d'edat
 
 l'any passat encara no eres major d'edat
 
- anyPassat <= 17
+ anyPassat <= 18
 
 tens com a molt 35 companys a classe
 
