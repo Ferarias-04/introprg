@@ -1,0 +1,25 @@
+Fernanda Arias 6/10/2025
+
+Exercici 11_05 Els blocs d'un programa
+
+Jerarquia de fitxers:
+                      
+
+
+
+public class DosEnOrdre {
+└── public static void main(String[] args) {
+    ├── System.out.println("Primer?)";
+    ├── int Primer = Integer.parseInt(Entrada.readLine());
+    ├── System.out.println("Segon?");
+    ├── int segon = Integer.parseInt(Entrada.readLine());
+    ├── if (primer >= segon){
+    │    └── System.out.println(segon + " i " + primer);
+    └── } else {
+          └──  System.out.println(primer + " i " + segon);
+       }
+        
+    }
+}
+ 
+ 
