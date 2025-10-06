@@ -3,7 +3,7 @@
 /*
  * Programa que ordena dos nombres
  */
-public class dosenordre {
+public class DosEnOrdre {
     public static void main(String[] args) {
         System.out.println("Primer?");
         int primer = Integer.parseInt(Entrada.readLine());
