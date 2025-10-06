@@ -1,6 +1,6 @@
 /* Fernanda Arias 6/10/2025*/
 
-/*
+/* Si els dos números son iguals el programa els possa independentment si es el primer o segon numero
  * Programa que ordena dos nombres
  */
 public class DosEnOrdre {
