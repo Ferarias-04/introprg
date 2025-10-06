@@ -14,7 +14,7 @@ public class Preso{
             System.out.println("Vos ja podeu anar a la presó");
         }
         if (edat < 18) {
-            System.out.println("Aneu amb compte" + " " + nom + " ! ");
+            System.out.println("Aneu amb compte" + " " + nom);
         }
     }
 }
