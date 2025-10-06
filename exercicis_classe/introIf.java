@@ -22,12 +22,13 @@ public class introIf{
      int dau = Integer.parseInt(Entrada.Readline());
       if (dau== 1) {
         System.out.println("Has perdut");
-      }
-      if (dau== 2){
-      System.out.println("Mala sort, perds igualment");
-      }
-      if (dau == 3){
-      System.out.println("Has guanyat, ets un campió!");
+      }else{
+          if (dau== 2){
+             System.out.println("Mala sort, perds igualment");
+          }
+          if (dau == 3){
+               System.out.println("Has guanyat, ets un campió!");
+          }
       }
     }      
       
