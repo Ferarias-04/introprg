@@ -1,4 +1,4 @@
-/* Fernanda Arias 6/10/2025 exercici preso */
+/* Fernanda Arias 6/10/2025 exercici preso. */
 
 /*
  * Programa que recorda que els majors d'edat són responsables davant la
