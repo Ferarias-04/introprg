@@ -37,7 +37,7 @@
                 
        }
         
-        System.out.println("Mes anterior" + " " + mesAnterior + "/" + anyAnterior + " i " + " " + "mes següent" + " " + mesSeguent + "/" + anySeguent);
+        System.out.println("Mes anterior" + " " + mesAnterior + "/" + anyAnterior + " i " + "mes següent" + " " + mesSeguent + "/" + anySeguent);
         
       }
         
