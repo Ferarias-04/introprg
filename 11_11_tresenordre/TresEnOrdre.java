@@ -34,7 +34,7 @@
         b = temp;
     }
    
-   System.out.println(a + " , " + b + " i " + c);
+   System.out.println(a + "," + " " + b + " i " + c);
    
         }
    
