@@ -1,16 +1,15 @@
 /* Fernanda Arias 7/10/2025 Exercici 11_10 Mesos i anys */
 
- import java.util.Scanner;
+
  
  public class MesosAnys {
      public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         
         System.out.println("Mes?");
-        int mes = sc.nextInt();
+        int mes = Integer.parseInt(Entrada.readLine());
         
         System.out.println("Any?");
-        int any = sc.nextInt();
+        int any = Integer.parseInt(Entrada.readLine());
         
         int mesAnterior, anyAnterior;
         int mesSeguent, anySeguent;
