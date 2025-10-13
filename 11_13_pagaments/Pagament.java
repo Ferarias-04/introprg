@@ -1,6 +1,6 @@
 /* Fernanda Arias 13/10/2025 Exercici 11_13 Fem un programa que ens demana el preu i el que paga, depenent del valor sobren o falten diners. També hi ha el cas de que no sobra ni falta res. */
 
-    public class pagament {
+    public class Pagament {
         public static void main(String[] args) {
         
             System.out.println("Preu?");
