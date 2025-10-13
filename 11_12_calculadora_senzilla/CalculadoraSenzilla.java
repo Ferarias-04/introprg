@@ -21,7 +21,6 @@ public class CalculadoraSenzilla {
             System.out.println(operand1 + " - " + operand2 + " = " + resultat);
         } else if (operador == '/') {
             double resultat = operand1 / operand2;
-            System.out.println(operand1 + " / " + operand2 + " = " + resultat);
             if (operand2 == 0) {
                 System.out.println("No es pot dividir entre 0");
             } else {
