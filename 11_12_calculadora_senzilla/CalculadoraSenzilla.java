@@ -20,8 +20,12 @@ public class CalculadoraSenzilla {
             double resultat = operand1 - operand2;
             System.out.println(operand1 + " - " + operand2 + " = " + resultat);
         } else if (operador == '/') {
+        
+            //es divisio per zero 
             double resultat = operand1 / operand2;
             System.out.println(operand1 + " / " + operand2 + " = " + resultat);
+        
+         
         }
     }
  }
