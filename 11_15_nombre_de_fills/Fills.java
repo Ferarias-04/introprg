@@ -15,7 +15,7 @@
             }   else if (fills > 1 && fills < 5) {
                 System.out.println("No t'avorreixes a casa, eh?");
             }   else if (fills > 4) {
-                System.out.println("Tu sí que fas país!");
+                System.out.println("Tu sí fas país!");
             }
       
       
