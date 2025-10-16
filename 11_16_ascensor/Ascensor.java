@@ -1,6 +1,6 @@
 /* Fernanda Arias 15/10/2025 Activitat 11_16 Ascensor. Farem un programa que dient-li el pis i el botó pujarà o baixarà.*/
 
-    public class ascensor {
+    public class Ascensor {
     public static void main(String[] args) {
 
         System.out.println("pis?");
