@@ -15,9 +15,9 @@
                 String estomac = Entrada.readLine();
 
                 if (estomac.equals("sí")) {
-                    System.out.println("Pren paracetamol.");
+                    System.out.println("Pren paracetamol");
                 } else {
-                    System.out.println("Pren una aspirina.");
+                    System.out.println("Pren una aspirina");
                 }
 
             } else {
@@ -29,12 +29,12 @@
                     int edat = Integer.parseInt(Entrada.readLine());
 
                     if (edat < 12) {
-                        System.out.println("Pren un caramel de mel.");
+                        System.out.println("Pren un caramel de mel");
                     } else {
-                        System.out.println("Pren un caramel d'eucaliptus.");
+                        System.out.println("Pren un caramel d'eucaliptus");
                     }
                 } else {
-                    System.out.println("Vine a la consulta.");
+                    System.out.println("Vine a la consulta");
                 }
             }
 
