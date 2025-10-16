@@ -17,7 +17,7 @@
                 if (estomac.equals("sí")) {
                     System.out.println("Pren paracetamol");
                 } else {
-                    System.out.println("Pren una aspirina");
+                    System.out.println("Pren aspirina");
                 }
 
             } else {
