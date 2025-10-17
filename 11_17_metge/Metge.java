@@ -20,7 +20,8 @@
                     System.out.println("Pren aspirina");
                 }
 
-            } else {
+            }  
+        } else {
                 System.out.println("Tos? (sí o no)");
                 String tos = Entrada.readLine();
 
@@ -38,7 +39,7 @@
                 }
             }
 
-        } 
+        
     }
 }
 
