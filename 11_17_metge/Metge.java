@@ -5,10 +5,12 @@
 
         System.out.println("Esternuts? (sí o no)");
         String esternuts = Entrada.readLine();
+        String malDeCap = "no";
+        String tos = "no";
 
         if (esternuts.equals("sí")) {
             System.out.println("Mal de cap? (sí o no)");
-            String malDeCap = Entrada.readLine();
+            malDeCap = Entrada.readLine();
 
             if (malDeCap.equals("sí")) {
                 System.out.println("Problemes d'estómac? (sí o no)");
@@ -20,10 +22,11 @@
                     System.out.println("Pren aspirina");
                 }
 
-            }  
-        } else {
+          }  
+        } if (esternuts.equals("no") && malDeCap.equals("no") || (esternuts.equals("sí") && malDeCap.equals("no"))) {
+          
                 System.out.println("Tos? (sí o no)");
-                String tos = Entrada.readLine();
+                tos = Entrada.readLine();
 
                 if (tos.equals("sí")) {
                     System.out.println("Edat?");
