@@ -1,0 +1,15 @@
+/* Fernanda Arias 21/10/2025 activitat 12_01 els tipus primitius de Java*/
+
+
+            TIPUS         BITS        MÍNIM       MÀXIM           EXEMPLE
+           
+            int            32         -2^31      (2^31)-1            42
+            boolean     indefinida    true        false            true
+            byte            8          -128        127               20
+            short          16        -32,768      32,767            2025
+            long           64         -2^63        2^63             122.234
+            float          32      -3.402823e38    3.402823e38     3.103843e32
+            double         64  -1.79769313486232e308 1.79769313486232e308  
+            exemple double: 1.51949317482232e301
+            char           16        '\u000'      '\ufff'          '\uaaa'
+            
