@@ -19,7 +19,7 @@
         System.out.println("\"" + textPrincipal + "\".isEmpty(): " + textPrincipal.isEmpty());
         System.out.println("\"" + textPrincipal + "\".charAt(" + numero + "): " + textPrincipal.charAt(numero));
         System.out.println("\"" + textPrincipal + "\".concat(\"" + textSecundari + "\"): " + textPrincipal.concat(textSecundari));
-        System.out.println("\"" + textPrincipal + "\".repeat(3): " + textPrincipal.repeat(3));
+        System.out.println("\"" + textPrincipal + "\".repeat(numero): " + textPrincipal.repeat(numero));
         System.out.println("\"" + textPrincipal + "\".toUpperCase(): " + textPrincipal.toUpperCase());
         System.out.println("\"" + textPrincipal + "\".toLowerCase(): " + textPrincipal.toLowerCase());
     }
