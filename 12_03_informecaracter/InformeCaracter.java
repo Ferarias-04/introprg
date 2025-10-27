@@ -10,8 +10,33 @@
         int posicio = Integer.parseInt(Entrada.readLine());
         char caracter = text.charAt(posicio);
        
+
+        System.out.println("Character.getName('" + caracter + "'): " + Character.getName(caracter));
+        System.out.println("Character.isDigit('" + caracter + "'): " + Character.isDigit(caracter));
+        System.out.println("Character.isJavaIdentifierStart('" + caracter + "'): " + Character.isJavaIdentifierStart(caracter));
+        System.out.println("Character.isJavaIdentifierPart('" + caracter + "'): " + Character.isJavaIdentifierPart(caracter));
+        System.out.println("Character.isLetter('" + caracter + "'): " + Character.isLetter(caracter));
+        System.out.println("Character.isLowerCase('" + caracter + "'): " + Character.isLowerCase(caracter));
+        System.out.println("Character.isUpperCase('" + caracter + "'): " + Character.isUpperCase(caracter));
+        System.out.println("Character.isWhitespace('" + caracter + "'): " + Character.isWhitespace(caracter));
+        System.out.println("Character.toLowerCase('" + caracter + "'): " + Character.toLowerCase(caracter));
+        System.out.println("Character.toUpperCase('" + caracter + "'): " + Character.toUpperCase(caracter));
+  
+  
+    }
+}
+
         
-        System.out.printf("Character.getName('%c'):%s\n", caracter, text);
+        
+        
+        
+        
+        
+        
+        
+        
+        
+      /*  System.out.printf("Character.getName('%c'):%s\n", caracter, text);
         System.out.printf("Character.isDigit('%d'):%s\n", posicio, text);
         System.out.printf("Character.isJavaIdentifierStart('%d'):%s\n", posicio, text);
         System.out.printf("Character.isJavaIdentifierPart('%d'):%s\n", posicio, text);
@@ -21,7 +46,7 @@
         System.out.printf("Character.isWhitespace('%c'):%s\n", caracter, text);
         System.out.printf("Character.toLowerCase('%c'):%s\n", caracter, text);
         System.out.printf("Character.toUpperCase('%c'):%s\n", caracter, text);
-     
+     */
             
-        }
-    }
+        
+    
