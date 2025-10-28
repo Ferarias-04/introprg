@@ -6,7 +6,7 @@
             System.out.println("Text?");
             String paraula =  Entrada.readLine();
             if (paraula.isEmpty()) {
-                System.out.println("Error");
+                System.out.println("El text no té lletres");
             }
            else if (paraula.charAt(0) == 'a' || paraula.charAt(0) == 'A') {
                 System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'a'");
