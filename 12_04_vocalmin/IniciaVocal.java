@@ -4,9 +4,8 @@
         public static void main(String[] args) {
         
             System.out.println("Text?");
-            String text = Entrada.readLine();
             String paraula =  Entrada.readLine();
-            if (text.isEmpty()) {
+            if (paraula.isBlank()) {
                 System.out.println("El text no té lletres");
             }
            else if (paraula.charAt(0) == 'a' || paraula.charAt(0) == 'A') {
