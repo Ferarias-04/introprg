@@ -5,6 +5,7 @@
         
             System.out.println("Text?");
             String paraula =  Entrada.readLine();
+            char primera = Character.toLowerCase(paraula.charAt(0));
             if (paraula.isBlank()) {
                 System.out.println("El text no té lletres");
             }
