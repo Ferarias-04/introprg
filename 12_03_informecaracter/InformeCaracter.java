@@ -8,7 +8,7 @@
         String text = Entrada.readLine();
         
         System.out.println("Posició?");
-        String posStr = Entrada.readLine();
+        //String posStr = Entrada.readLine();
         
         int posicio = Integer.parseInt(Entrada.readLine());
         char caracter = text.charAt(posicio);
@@ -16,9 +16,9 @@
          if (text.isEmpty()) {
             return;
         }
-         if (posStr.isEmpty()) {
+         /*if (posStr.isEmpty()) {
             return;
-        }
+        }*/
 
         System.out.println("Character.getName('" + caracter + "'): " + Character.getName(caracter));
         System.out.println("Character.isDigit('" + caracter + "'): " + Character.isDigit(caracter));
