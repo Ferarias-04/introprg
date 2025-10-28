@@ -14,18 +14,12 @@
             //String posStr = Entrada.readLine();
             
             int posicio = Integer.parseInt(Entrada.readLine());
-            if (posicio < 0) {
-            System.out.println("Fora de rang");
+            if (posicio < 0 || posicio > text.length()) {
+                System.out.println("Fora de rang");
             } else {
             
             char caracter = text.charAt(posicio);
-             
-           /*  if (text.isEmpty()) {
-                return;
-            }
-             /*if (posStr.isEmpty()) {
-                return;
-            }*/
+         
 
             System.out.println("Character.getName('" + caracter + "'): " + Character.getName(caracter));
             System.out.println("Character.isDigit('" + caracter + "'): " + Character.isDigit(caracter));
