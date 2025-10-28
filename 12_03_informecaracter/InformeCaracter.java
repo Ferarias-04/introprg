@@ -14,6 +14,10 @@
             //String posStr = Entrada.readLine();
             
             int posicio = Integer.parseInt(Entrada.readLine());
+            if (posicio < 0) {
+            System.out.println("Error");
+            } else {
+            
             char caracter = text.charAt(posicio);
              
            /*  if (text.isEmpty()) {
@@ -34,6 +38,7 @@
             System.out.println("Character.toLowerCase('" + caracter + "'): " + Character.toLowerCase(caracter));
             System.out.println("Character.toUpperCase('" + caracter + "'): " + Character.toUpperCase(caracter));
   
+ }
   }
     }
 }
