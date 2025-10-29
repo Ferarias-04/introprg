@@ -28,7 +28,7 @@
                 System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'");
             }    
            else {
-            System.out.println("\"" + paraula + "\"" + "no inicia amb vocal");
+            System.out.println("\"" + paraula + "\"" + " no inicia amb vocal");
            }    
                 
                         
