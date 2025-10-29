@@ -5,38 +5,30 @@
         
             System.out.println("Text?");
             String paraula =  Entrada.readLine();
-            char primera = Character.toLowerCase(paraula.charAt(0));
             if (paraula.isBlank()) {
                 System.out.println("El text no té lletres");
             } 
-           else if (paraula.charAt(0) == 'a' || paraula.charAt(0) == 'A') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'a'");
+            else {
+            char primera = paraula.charAt(0);
+            char minuscula = Character.toLowerCase(primera);
+            
+           if (minuscula == 'a') {
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
             }
-            else if (paraula.charAt(0) == 'e' || paraula.charAt(0) == 'E') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'e'");
+            else if (minuscula == 'e') {
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
             }
-           else if (paraula.charAt(0) == 'i' || paraula.charAt(0) == 'I') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'i'"); 
+           else if (minuscula == 'i') {
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'"); 
             }
-           else if (paraula.charAt(0) == 'o'|| paraula.charAt(0) == 'O') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'o'");
+           else if (minuscula == 'o') {
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
             }
-           else if (paraula.charAt(0) == 'u' || paraula.charAt(0) == 'U') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal 'u'");
+           else if (minuscula == 'u') {
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
             }        
                 
-        
-          
-          
-          
-          
-          
-      
-      
-      
-          /*  if (paraula.startsWith(vocals)) {
-                System.out.println("\"" + paraula + "\"" + "inicia amb la vocal" + "'" + vocals + "'");
-            } */
                         
         }
     }
+ }
