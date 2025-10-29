@@ -13,19 +13,19 @@
             char minuscula = Character.toLowerCase(primera);
             
            if (minuscula == 'a') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'");
             }
             else if (minuscula == 'e') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'");
             }
            else if (minuscula == 'i') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'"); 
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'"); 
             }
            else if (minuscula == 'o') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'");
             }
            else if (minuscula == 'u') {
-                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal" + "'" + primera + "'");
+                System.out.println("\"" + paraula + "\"" + " " + "inicia amb la vocal " + "'" + primera + "'");
             }        
                 
                         
