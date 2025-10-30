@@ -14,7 +14,7 @@
             if (!Character.isLetter(ultima) || ultima == 'a' || ultima == 'e' || ultima == 'i' || ultima == 'o' || ultima == 'u') {
                 System.out.println("\"" + paraula + "\"" + " " + "no finalitza amb lletra no vocal");
             } else {
-                System.out.println("\"" + paraula + "\"" + " " + "finalitza amb lletra no vocal" + " " + "'"+ ultima + "'");
+                System.out.println("\"" + paraula + "\"" + " " + "finalitza amb la lletra no vocal" + " " + "'"+ ultima + "'");
             }
                    
         }
