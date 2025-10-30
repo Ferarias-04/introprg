@@ -11,7 +11,7 @@
             else {
             char ultima = paraula.charAt(paraula.length() -1);
             char minuscula = Character.toLowerCase(ultima);
-            if (!Character.isLetter(ultima) || ultima == 'a' || ultima == 'e' || ultima == 'i' || ultima == 'o' || ultima == 'u') {
+            if (!Character.isLetter(ultima) || minuscula == 'a' || minuscula == 'e' || minuscula == 'i' || minuscula == 'o' || minuscula == 'u') {
                 System.out.println("\"" + paraula + "\"" + " " + "no finalitza amb lletra no vocal");
             } else {
                 System.out.println("\"" + paraula + "\"" + " " + "finalitza amb la lletra no vocal" + " " + "'"+ ultima + "'");
