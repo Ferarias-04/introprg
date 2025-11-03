@@ -1,6 +1,6 @@
 /* Fernanda Arias 3/11/2025 Activitat 12_09, farem mitjançant una entrada de màxim 6 dígits un rellotge que ens indiqui la hora.*/
 
-   public class hora {
+   public class Hora {
       public static void main(String[] args) {
       System.out.println("Hora?");
       String entrada = Entrada.readLine();
