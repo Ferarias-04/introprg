@@ -14,7 +14,7 @@
                 parells = parells + 1;
             }
             
-            System.out.println("Introdueix un número");
+            System.out.println("Introdueix un valor");
             num = Integer.parseInt(Entrada.readLine());
         }
 
