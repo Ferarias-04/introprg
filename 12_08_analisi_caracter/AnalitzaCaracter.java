@@ -27,7 +27,7 @@
             } else if (Character.isDigit(caracter)) {
                 System.out.println("'" + caracter + "'" + " " + "és un dígit");
             } else {
-                System.out.println("'" + caracter + "'" + " " +"és un altre caràcter");
+                System.out.println("'" + caracter + "'" + " " +"és una altre cosa");
             }
            
            
