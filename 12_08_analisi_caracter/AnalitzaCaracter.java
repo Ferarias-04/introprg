@@ -7,7 +7,7 @@
         String text = Entrada.readLine();
         
         if (text.isEmpty()) {
-            System.out.println("Error");
+            System.out.println("Text buit");
         } else {
             System.out.println("Posició?");
             int posicio = Integer.parseInt(Entrada.readLine());
