@@ -21,7 +21,7 @@
             char caracter = text.charAt(posicioCaracter);
             
             if (Character.isUpperCase(caracter)) {
-                System.out.println("'" + caracter + "'" + " " + "éss una lletra majúscula");
+                System.out.println("'" + caracter + "'" + " " + "és una lletra majúscula");
             } else if (Character.isLowerCase(caracter)) {
                 System.out.println("'" + caracter + "'" + " " + "és una lletra minuscula");
             } else if (Character.isDigit(caracter)) {
