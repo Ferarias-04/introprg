@@ -23,7 +23,7 @@
             if (Character.isUpperCase(caracter)) {
                 System.out.println("'" + caracter + "'" + " " + "és una lletra majúscula");
             } else if (Character.isLowerCase(caracter)) {
-                System.out.println("'" + caracter + "'" + " " + "és una lletra minuscula");
+                System.out.println("'" + caracter + "'" + " " + "és una lletra minúscula");
             } else if (Character.isDigit(caracter)) {
                 System.out.println("'" + caracter + "'" + " " + "és un dígit");
             } else {
