@@ -5,7 +5,7 @@
         int num;
         int parells = 0;
 
-        System.out.println("Introdueix un número");
+        System.out.println("Introdueix un valor");
         num = Integer.parseInt(Entrada.readLine());
 
         while (num >= 0) {
