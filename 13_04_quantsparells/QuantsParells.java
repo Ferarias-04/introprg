@@ -18,7 +18,7 @@
             num = Integer.parseInt(Entrada.readLine());
         }
 
-        System.out.println("S'han introduït " + parells + " valors parells");
+        System.out.println("Nombre de parells introduïts " + parells + " valors parells");
     }
 }
 
