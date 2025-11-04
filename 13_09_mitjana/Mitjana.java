@@ -13,7 +13,7 @@
             suma = suma + nota;
             comptador = comptador + 1;
 
-            System.out.println("Introdueix una nota");
+            System.out.println("Introdueix un valor");
             nota = Integer.parseInt(Entrada.readLine());
         }
 
