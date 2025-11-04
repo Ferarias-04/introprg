@@ -6,7 +6,7 @@
         int comptador = 0;
         int nota;
 
-        System.out.println("Introdueix una nota");
+        System.out.println("Introdueix un valor");
         nota = Integer.parseInt(Entrada.readLine());
 
         while (nota >= 0 && nota <= 100) {
