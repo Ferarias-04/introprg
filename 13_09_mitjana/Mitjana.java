@@ -19,7 +19,7 @@
 
         if (comptador > 0) {
             double mitjana = (double) suma / comptador;
-            System.out.println("La mitjana és " + mitjana);
+            System.out.println("La mitjana de les notes vàlides és " + mitjana);
         } else {
             System.out.println("Cap nota vàlida introduïda");
         }
