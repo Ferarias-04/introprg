@@ -21,7 +21,7 @@
             double mitjana = (double) suma / comptador;
             System.out.println("La mitjana és " + mitjana);
         } else {
-            System.out.println("No s'ha introduït cap nota vàlida");
+            System.out.println("Cap nota vàlida introduïda");
         }
     }
 }
