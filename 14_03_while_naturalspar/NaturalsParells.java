@@ -6,7 +6,7 @@
         int numero = Integer.parseInt(args[0]);
 
         if (numero < 2) {
-            System.out.println("Cap valor parell entre 1 i " + numero);
+            System.out.println("Cap valor parell creixent 1 i " + numero);
         } else {
             int contador = 2;
             while (contador <= numero) {
