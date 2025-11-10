@@ -4,13 +4,19 @@
         public static void main(String[] args) {
         
         
-        int numIntroduit = Integer.parseInt(args[0]);
+        String numIntroduit = args[0];
         int numero = 1;
         
-        while (numero <= numIntroduit) {
-        
-        System.out.println(numero);
+        while (!numIntroduit.isBlank()) {
+        int numeroIntroduit = Integer.parseInt(numIntroduit);
+      
+            if (numero <= numeroIntroduit) {
+            
+             System.out.println(numero);
         numero = numero + 1;
+            
+            }
+        
         
         }
             
