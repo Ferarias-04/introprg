@@ -4,12 +4,18 @@
        public static void main(String[] args) {
        
         int numero = Integer.parseInt(args[0]);
-
-        int contador = 2;
-        while (contador <= numero) {
-            System.out.println(contador);
-            contador = contador + 2;
-        }
+        if (numero <= 1) {
+            System.out.println("Cap valor parell creixent entre 1 i " + numero);
+        } else {
+        
+            int contador = 2;
+        
+            while (contador <= numero) {
+             System.out.println(contador);
+             contador = contador + 2;
+            }
+        
+        }  
     }
 }
 
