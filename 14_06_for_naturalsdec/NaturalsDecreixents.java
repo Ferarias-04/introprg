@@ -6,7 +6,7 @@
         int num = Integer.parseInt(args[0]);
         
         if (num < 1) {
-            System.out.println("Cap valor creixent entre " + num + " i 1");
+            System.out.println("Cap valor decreixent entre " + num + " i 1");
         } else {
             for (int contador = num; contador >= 1; contador = contador - 1) {
                 System.out.println(contador);
