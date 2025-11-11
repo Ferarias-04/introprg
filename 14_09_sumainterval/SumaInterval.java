@@ -2,37 +2,27 @@
 
     public class SumaInterval {
         public static void main(String[] args) {
-
+        
         System.out.println("primer?");
         int primer = Integer.parseInt(Entrada.readLine());
-        
-        if (primer < 0) {
-            System.out.println("Valor no vàlid");
+        System.out.println("segon?");
+        int segon = Integer.parseInt(Entrada.readLine());
+
+        int inici, fi;
+        if (primer <= segon) {
+            inici = primer;
+            fi = segon;
         } else {
-            System.out.println("segon?");
-            int segon = Integer.parseInt(Entrada.readLine());
-            
-            if (segon < 0) {
-                System.out.println("Valor no vàlid");
-            } else {
-                int inici;
-                int fi;
+            inici = segon;
+            fi = primer;
+        }
 
-                if (primer < segon) {
-                    inici = primer;
-                    fi = segon;
-                } else {
-                    inici = segon;
-                    fi = primer;
-                }
-
-                int suma = 0;
-                for (int i = inici; i <= fi; i = i + 1) {
-                    System.out.println(suma + " + " + i + " = " + (suma + i));
-                    suma = suma + i;
-                }
-            }
+        int suma = 0;
+        for (int valor = inici; valor <= fi; valor = valor + 1) {
+            System.out.println(suma + " + " + valor + " = " + (suma + valor));
+            suma = suma + valor;
         }
     }
 }
+
 
