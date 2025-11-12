@@ -18,7 +18,7 @@
                 int quantes = Integer.parseInt(Entrada.readLine());
 
                 if (quantes < 1) {
-                    System.out.println("ERROR: '!' no és una lletra vàlida.");
+                    System.out.println("ERROR: una com a mínim");
                 } else {
                     for (int i = 0; i < quantes; i = i + 1) {
                         char c = (char)(lletra + i);
