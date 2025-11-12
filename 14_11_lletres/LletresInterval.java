@@ -12,7 +12,7 @@
 
             // Validar que sea A-Z o a-z
             if (!((lletra >= 'a' && lletra <= 'z') || (lletra >= 'A' && lletra <= 'Z'))) {
-                System.out.println("ERROR: " + "'" + lletra + "'" + "no és una lletra vàlida.");
+                System.out.println("ERROR: " + "'" + lletra + "'" + " no és una lletra vàlida.");
             } else {
                 System.out.println("quantes?");
                 int quantes = Integer.parseInt(Entrada.readLine());
@@ -29,7 +29,7 @@
                             if (c > 'z') c = (char)('a' + (c - 'z' - 1));
                         }
 
-                        System.out.print(c);
+                        System.out.print(c); 
                     }
                     System.out.println(); // salto final
                 }
