@@ -5,33 +5,36 @@
         System.out.println("lletra?");
         String text = Entrada.readLine();
 
+        // Comprovem que només tingui un caràcter
         if (text.length() != 1) {
-            System.out.println("ERROR: cal especificar una única lletra.");
+            System.out.println("error");
         } else {
             char lletra = text.charAt(0);
 
-            // Validar que sea A-Z o a-z
+            // Comprovem que sigui una lletra entre a-z o A-Z
             if (!((lletra >= 'a' && lletra <= 'z') || (lletra >= 'A' && lletra <= 'Z'))) {
-                System.out.println("ERROR: " + "'" + lletra + "'" + " no és una lletra vàlida.");
+                System.out.println("error");
             } else {
                 System.out.println("quantes?");
                 int quantes = Integer.parseInt(Entrada.readLine());
 
+                // Comprovem que el nombre sigui positiu
                 if (quantes < 1) {
-                    System.out.println("ERROR: una com a mínim");
+                    System.out.println("error");
                 } else {
+                    // Mostrem les lletres amb un for
                     for (int i = 0; i < quantes; i = i + 1) {
-                        char c = (char)(lletra + quantes);
-
+                        char c;
                         if (Character.isUpperCase(lletra)) {
-                            if (c > 'Z') c = (char)('A' + (c - 'Z' - 1));
+                            // A-Z (majúscules)
+                            c = (char)('A' + ((lletra - 'A' + i) % 26));
                         } else {
-                            if (c > 'z') c = (char)('a' + (c - 'z' - 1));
+                            // a-z (minúscules)
+                            c = (char)('a' + ((lletra - 'a' + i) % 26));
                         }
-
-                        System.out.print(c); 
+                        System.out.print(c);
                     }
-                    System.out.println(); // salto final
+                    System.out.println();
                 }
             }
         }
