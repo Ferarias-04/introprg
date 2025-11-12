@@ -19,35 +19,3 @@
     }
 }
 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    /*
-        } else {
-            for (int valor = inici; valor >= fi; valor = valor - 1) {
-                System.out.println(valor);
-            }
-        }
-    }
-}
-*/
-
