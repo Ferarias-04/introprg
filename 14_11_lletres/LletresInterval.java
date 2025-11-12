@@ -20,7 +20,7 @@
 
                 // Comprovem que el nombre sigui positiu
                 if (quantes < 1) {
-                    System.out.println("error");
+                    System.out.println("ERROR: una com a mínim");
                 } else {
                     // Mostrem les lletres amb un for
                     for (int i = 0; i < quantes; i = i + 1) {
