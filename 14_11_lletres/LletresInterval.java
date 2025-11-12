@@ -20,7 +20,7 @@
                 if (quantes < 1) {
                     System.out.println("ERROR: una com a mínim");
                 } else {
-                    for (int i = 0; i < quantes; i = i + 1) {
+                    for (int i = 0; i < quantes; i = i + quantes) {
                         char c = (char)(lletra + i);
 
                         if (Character.isUpperCase(lletra)) {
