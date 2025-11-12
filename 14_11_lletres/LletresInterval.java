@@ -6,7 +6,7 @@
         String text = Entrada.readLine();
 
         if (text.length() != 1) {
-            System.out.println("error");
+            System.out.println("ERROR: cal especificar una única lletra.");
         } else {
             char lletra = text.charAt(0);
 
