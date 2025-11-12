@@ -32,7 +32,7 @@
                     System.out.println("El " + any + " teníeu " + i + " anys");
                 }
               }
-                System.out.println("Ádeu " + nom);
+                System.out.println("Adéu " + nom);
             }
         }
      }
