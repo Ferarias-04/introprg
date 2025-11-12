@@ -18,7 +18,7 @@
                 int quantes = Integer.parseInt(Entrada.readLine());
 
                 if (quantes < 1) {
-                    System.out.println("error");
+                    System.out.println("ERROR: '!' no és una lletra vàlida.");
                 } else {
                     // Imprimir exactamente quantes letras, envolviendo tras Z/z
                     for (int i = 0; i < quantes; i = i + 1) {
