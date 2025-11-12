@@ -5,37 +5,37 @@
         System.out.println("lletra?");
         String text = Entrada.readLine();
 
-        // Comprovem que només tingui un caràcter
         if (text.length() != 1) {
             System.out.println("error");
         } else {
             char lletra = text.charAt(0);
 
-            // Comprovem que sigui una lletra entre a-z o A-Z
+            // Validar que sea A-Z o a-z
             if (!((lletra >= 'a' && lletra <= 'z') || (lletra >= 'A' && lletra <= 'Z'))) {
                 System.out.println("error");
             } else {
                 System.out.println("quantes?");
                 int quantes = Integer.parseInt(Entrada.readLine());
 
-                // Comprovem que el nombre sigui positiu
                 if (quantes < 1) {
                     System.out.println("error");
                 } else {
-                    // Mostrem les lletres amb for
+                    // Imprimir exactamente quantes letras, envolviendo tras Z/z
                     for (int i = 0; i < quantes; i = i + 1) {
-                        char seguent = (char) (lletra + i);
+                        char c = (char)(lletra + i);
 
-                        // Si passem de 'Z' o 'z', tornem a començar
-                        if (Character.isUpperCase(lletra) && seguent > 'Z') {
-                            seguent = (char) ('A' + (seguent - 'Z' - 1));
-                        } else if (Character.isLowerCase(lletra) && seguent > 'z') {
-                            seguent = (char) ('a' + (seguent - 'z' - 1));
+                        if (Character.isUpperCase(lletra)) {
+                            if (c > 'Z') c = (char)('A' + (c - 'Z' - 1));
+                        } else {
+                            if (c > 'z') c = (char)('a' + (c - 'z' - 1));
                         }
 
+                        System.out.print(c);
                     }
+                    System.out.println(); // salto final
                 }
             }
         }
     }
 }
+
