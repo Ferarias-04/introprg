@@ -26,8 +26,12 @@
                 System.out.println("El " + anyNaixement + " vau néixer");
                 for (int i = 1; i < edat; i = i + 1) {
                     int any = anyNaixement + i;
+                    if (i == 1) {
+                        System.out.println("El " + any + " teníeu " + i + " any");
+                    } else {
                     System.out.println("El " + any + " teníeu " + i + " anys");
                 }
+              }
                 System.out.println("Ádeu " + nom);
             }
         }
