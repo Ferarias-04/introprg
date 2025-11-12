@@ -12,7 +12,7 @@
 
             // Validar que sea A-Z o a-z
             if (!((lletra >= 'a' && lletra <= 'z') || (lletra >= 'A' && lletra <= 'Z'))) {
-                System.out.println("ERROR: '!' no és una lletra vàlida.");
+                System.out.println("ERROR: " + "'" + lletra + "'" + "no és una lletra vàlida.");
             } else {
                 System.out.println("quantes?");
                 int quantes = Integer.parseInt(Entrada.readLine());
@@ -20,7 +20,6 @@
                 if (quantes < 1) {
                     System.out.println("ERROR: '!' no és una lletra vàlida.");
                 } else {
-                    // Imprimir exactamente quantes letras, envolviendo tras Z/z
                     for (int i = 0; i < quantes; i = i + 1) {
                         char c = (char)(lletra + i);
 
