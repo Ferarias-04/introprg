@@ -17,10 +17,10 @@
             //calculem l'any de naixement
             int anyNaixement = anyActual - edat;
             if (edat == 0) {
-                System.out.println("Ádeu " + nom);
+                System.out.println("Adéu " + nom);
             } else if (edat == 1) {
                 System.out.println("El " + anyNaixement + " vau néixer");
-                System.out.println("Ádeu " + nom);
+                System.out.println("Adéu " + nom);
             }
             else {
                 System.out.println("El " + anyNaixement + " vau néixer");
