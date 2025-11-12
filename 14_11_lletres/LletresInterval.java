@@ -20,8 +20,8 @@
                 if (quantes < 1) {
                     System.out.println("ERROR: una com a mínim");
                 } else {
-                    for (int i = 0; i < quantes; i = i + quantes) {
-                        char c = (char)(lletra + i);
+                    for (int i = 0; i < quantes; i = i + 1) {
+                        char c = (char)(lletra + quantes);
 
                         if (Character.isUpperCase(lletra)) {
                             if (c > 'Z') c = (char)('A' + (c - 'Z' - 1));
