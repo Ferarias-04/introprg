@@ -7,7 +7,7 @@
         char caracter = '*';
             for (int fila = 1; fila <= numero; fila++) {
                 for (int columna = 1; columna <= fila; columna++) {
-                    System.out.print(" " + caracter);
+                    System.out.print(caracter);
             }
             System.out.println();
        }
