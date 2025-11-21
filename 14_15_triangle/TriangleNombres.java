@@ -6,6 +6,9 @@
         System.out.println("Nombre?");
         int nombre = Integer.parseInt(Entrada.readLine());
         
+        if (nombre <= 0) {
+            System.out.println("Valor inadequat");
+        }
          for (int fila = 1; fila <= nombre; fila++) {
                 for (int columna = fila; columna >= 1; columna--) {
                     System.out.print(" " + columna);
