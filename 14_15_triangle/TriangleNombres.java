@@ -11,7 +11,7 @@
         } else {
          for (int fila = 1; fila <= nombre; fila++) {
                 for (int columna = fila; columna >= 1; columna--) {
-                    System.out.print(" " + columna);
+                    System.out.print(columna);
             }
             System.out.println();
        }
