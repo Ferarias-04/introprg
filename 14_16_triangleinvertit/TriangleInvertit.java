@@ -12,7 +12,7 @@
             for (int fila = nombre; fila >= 1; fila--) {
                 for (int columna = 1; columna <= fila; columna++) {
                     if (columna < fila) {
-                    System.out.print(columna + " ,");
+                    System.out.print(columna + ", ");
                     } else {
                         System.out.println(columna);
                     }  
