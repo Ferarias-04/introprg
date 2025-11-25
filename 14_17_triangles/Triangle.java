@@ -6,9 +6,8 @@
         System.out.println("quants?");
         int quants = Integer.parseInt(Entrada.readLine());
 
-        // Si és menor que 1, no fem res més
         if (quants < 1) {
-            // no cal posar return, simplement s'acaba el main
+            System.out.println("Error");
         } else {
 
             int maxim = 9;        // el dígit més gran
