@@ -8,8 +8,8 @@
         
         for (int posicio = 0; posicio <= text.length() -1; posicio++) {
             char e = text.charAt(posicio);
-            if (e == ' ') {
-                 System.out.print(" ");
+            if (e == ' ' || e == '.') {
+                 System.out.print(e);
             }
            else {
               System.out.print("(" + text.charAt(posicio) + ")");  
