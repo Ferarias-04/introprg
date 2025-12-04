@@ -14,7 +14,7 @@
                    System.out.print(p); 
                    primera = false;
                 } else {
-                System.out.print(" ,");
+                System.out.print(", ");
                 System.out.print(p);
             }
                 
