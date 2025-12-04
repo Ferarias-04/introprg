@@ -7,8 +7,17 @@
         String text = Entrada.readLine();
         
         for (int posicio = 0; posicio <= text.length() -1; posicio++) {
-            System.out.print("(" + text.charAt(posicio) + ")");
+            char e = text.charAt(posicio);
+            if (e == ' ') {
+                 System.out.print(" ");
+            }
+           else {
+              System.out.print("(" + text.charAt(posicio) + ")");  
+           }
         }
             System.out.println();
         }
     }
+    
+    
+    
