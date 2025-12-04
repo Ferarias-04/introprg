@@ -8,11 +8,11 @@
         
         for (int posicio = 0; posicio <= text.length() -1; posicio++) {
             char e = text.charAt(posicio);
-            if (e == ' ' || e == '.') {
-                 System.out.print(e);
+            if (Character.isLetter(e)) {
+                  System.out.print("(" + text.charAt(posicio) + ")");  
             }
            else {
-              System.out.print("(" + text.charAt(posicio) + ")");  
+              System.out.print(e);
            }
         }
             System.out.println();
@@ -20,4 +20,4 @@
     }
     
     
-    
+   
