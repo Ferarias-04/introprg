@@ -1,0 +1,51 @@
+/* Fernanda Arias 7/12/2025 farem un programa que implementara el lloro amb finalització una cadena buida.*/
+
+    public class Distribuidor {
+        public static void main(String[] args) {
+        
+        System.out.println("Introduïu texts (INTRO per finalitzar)");
+        String text = Entrada.readLine();
+        //boolean hasTrobat = false;
+        String vocalsTrobades = "";
+        String consonantsTrobades = "";
+        String nombresTrobats = "";
+        String simbolsTrobats = "";
+        
+        for (int i = 0; i < text.length(); i++) {
+            char c = text.charAt(i);
+           
+            if (c == 'à' || c == 'a' || c == 'è'|| c == 'e' || c == 'é' || c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' || c == 'u' || c == 'ú' || c == 'ü' ) {
+                vocalsTrobades = vocalsTrobades + c;
+            } else if (Character.isLetter(c) && c != 'à' && c != 'a' && c != 'è'&& c != 'e' && c != 'é' && c != 'i' && c != 'ï' && c != 'ò' && c != 'o' && c != 'ó' && c != 'u' && c != 'ú' && c != 'ü') {
+            
+                consonantsTrobades = consonantsTrobades + c;
+            } else if (Character.isDigit(c)) {
+                nombresTrobats = nombresTrobats + c;
+            } else {
+                if (!Character.isLetter(c) && !Character.isDigit(c) && c != ' ' ) {
+                   simbolsTrobats = simbolsTrobats + c;
+                }
+            }
+        }
+        System.out.println("Vocals: " + vocalsTrobades.toUpperCase());
+        System.out.println("Consonants: " + consonantsTrobades.toUpperCase());
+        System.out.println("Nombres: " + nombresTrobats);
+        System.out.println("Símbols: " + simbolsTrobats);
+        }
+    }
+    
+   /* public class Distribuidor {
+        public static void main(String[] args) {
+        
+        System.out.println("Paraula?");
+        String paraula = Entrada.readLine();
+        
+        for (int i = 0; i < paraula.length(); i++) {
+            char c = paraula.charAt(i);
+            if (c == 'j') {
+                System.out.println("S'ha trobjat una j a la posició " +i);
+            }
+        }
+        
+        }
+    } */
