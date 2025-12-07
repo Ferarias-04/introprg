@@ -11,6 +11,7 @@
         String nombresTrobats = "";
         String simbolsTrobats = "";
         
+        while (!text.isEmpty()) {
         for (int i = 0; i < text.length(); i++) {
             char c = text.charAt(i);
            
@@ -27,6 +28,8 @@
                 }
             }
         }
+        text = Entrada.readLine();
+      }
         System.out.println("Vocals: " + vocalsTrobades.toUpperCase());
         System.out.println("Consonants: " + consonantsTrobades.toUpperCase());
         System.out.println("Nombres: " + nombresTrobats);
