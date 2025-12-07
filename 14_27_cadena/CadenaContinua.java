@@ -6,7 +6,7 @@
         System.out.println("Text?");
         String text = Entrada.readLine();
         if (text.isBlank()) {
-            System.out.println("Error");
+            System.out.println("ERROR: el text no conté caràcters no blancs");
         } else {
         System.out.println("Nombre?");
         int nombre = Integer.parseInt(Entrada.readLine());
