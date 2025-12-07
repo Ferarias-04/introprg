@@ -167,8 +167,15 @@
 
         System.out.println("Vocals: " + vocalsSortida);
         System.out.println("Consonants: " + consonantsSortida);
-        System.out.println("Nombres: " + nombresTrobats);
-        System.out.println("Símbols: " + simbolsTrobats);
+
+        if (!nombresTrobats.isEmpty()) {
+            System.out.println("Nombres: " + nombresTrobats);
+        }
+
+        if (!simbolsTrobats.isEmpty()) {
+            System.out.println("Símbols: " + simbolsTrobats);
+        }
+
     }
 }
 
