@@ -31,7 +31,19 @@
 
              else if (Character.isLetter(c) && c != 'à' && c != 'a' && c != 'è'&& c != 'e' && c != 'é' && c != 'i' && c != 'ï' && c != 'ò' && c != 'o' && c != 'ó' && c != 'u' && c != 'ú' && c != 'ü') {
             
-                consonantsTrobades = consonantsTrobades + c;
+                boolean jaExisteix = false;
+                // comprovar si la consonant ja hi era
+                for (int k = 0; k < consonantsTrobades.length(); k++) {
+                    if (consonantsTrobades.charAt(k) == c) {
+                        jaExisteix = true;
+                    }
+                }
+
+                    // si no hi era, afegir-la
+                    if (!jaExisteix) {
+                        consonantsTrobades = consonantsTrobades + c;
+                    }
+        
             } else if (Character.isDigit(c)) {
                 nombresTrobats = nombresTrobats + c;
             } else {
@@ -48,19 +60,3 @@
         System.out.println("Símbols: " + simbolsTrobats);
         }
     }
-    
-   /* public class Distribuidor {
-        public static void main(String[] args) {
-        
-        System.out.println("Paraula?");
-        String paraula = Entrada.readLine();
-        
-        for (int i = 0; i < paraula.length(); i++) {
-            char c = paraula.charAt(i);
-            if (c == 'j') {
-                System.out.println("S'ha trobjat una j a la posició " +i);
-            }
-        }
-        
-        }
-    } */
