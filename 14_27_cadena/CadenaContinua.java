@@ -14,7 +14,7 @@
         
         } else {
             for (int i = 0; i < nombre; i++) {
-                System.out.println(text.charAt(i % text.length()));
+                System.out.print(text.charAt(i % text.length()));
             }
         }
         
