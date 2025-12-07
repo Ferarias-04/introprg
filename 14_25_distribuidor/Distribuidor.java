@@ -1,6 +1,6 @@
 /* Fernanda Arias 7/12/2025 farem un programa que implementara el lloro amb finalització una cadena buida.*/
 
-    public class Distribuidor {
+  /*  public class Distribuidor {
         public static void main(String[] args) {
         
         System.out.println("Introduïu texts (INTRO per finalitzar)");
@@ -42,7 +42,7 @@
                     // si no hi era, afegir-la
                     if (!jaExisteix) {
                         consonantsTrobades = consonantsTrobades + c;
-                    }
+               }     
         
             } else if (Character.isDigit(c)) {
                 nombresTrobats = nombresTrobats + c;
@@ -59,4 +59,106 @@
         System.out.println("Nombres: " + nombresTrobats);
         System.out.println("Símbols: " + simbolsTrobats);
         }
+    } */
+    
+    public class Distribuidor {
+        public static void main(String[] args) {
+    
+        System.out.println("Introduïu texts (INTRO per finalitzar)");
+        String text = Entrada.readLine();
+
+        String vocalsTrobades = "";
+        String consonantsTrobades = "";
+        String nombresTrobats = "";
+        String simbolsTrobats = "";
+        
+        while (!text.isEmpty()) {
+
+            for (int i = 0; i < text.length(); i++) {
+                char c = text.charAt(i);
+
+              
+                if (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
+                    c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
+                    c == 'u' || c == 'ú' || c == 'ü') {
+
+                    boolean jaExisteix = false;
+
+                    for (int k = 0; k < vocalsTrobades.length(); k++) {
+                        if (vocalsTrobades.charAt(k) == c) {
+                            jaExisteix = true;
+                        }
+                    }
+
+                    if (!jaExisteix) {
+                        vocalsTrobades = vocalsTrobades + c;
+                    }
+                }
+
+             
+                else if (Character.isLetter(c)) {
+
+                    boolean esVocal = (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
+                                       c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
+                                       c == 'u' || c == 'ú' || c == 'ü');
+
+                    if (!esVocal) {
+
+                        boolean jaExisteix = false;
+
+                        for (int k = 0; k < consonantsTrobades.length(); k++) {
+                            if (consonantsTrobades.charAt(k) == c) {
+                                jaExisteix = true;
+                            }
+                        }
+
+                        if (!jaExisteix) {
+                            consonantsTrobades = consonantsTrobades + c;
+                        }
+                    }
+                }
+
+                else if (Character.isDigit(c)) {
+
+                    boolean jaExisteix = false;
+
+                    for (int k = 0; k < nombresTrobats.length(); k++) {
+                        if (nombresTrobats.charAt(k) == c) {
+                            jaExisteix = true;
+                        }
+                    }
+
+                    if (!jaExisteix) {
+                        nombresTrobats = nombresTrobats + c;
+                    }
+                }
+                else {
+
+                    if (c != ' ') {  // ignorem espais
+                        boolean jaExisteix = false;
+
+                        for (int k = 0; k < simbolsTrobats.length(); k++) {
+                            if (simbolsTrobats.charAt(k) == c) {
+                                jaExisteix = true;
+                            }
+                        }
+
+                        if (!jaExisteix) {
+                            simbolsTrobats = simbolsTrobats + c;
+                        }
+                    }
+                }
+            }
+
+            text = Entrada.readLine(); // llegir nova línia
+        }
+
+        System.out.println("Vocals: " + vocalsTrobades.toUpperCase());
+        System.out.println("Consonants: " + consonantsTrobades.toUpperCase());
+        System.out.println("Nombres: " + nombresTrobats);
+        System.out.println("Símbols: " + simbolsTrobats);
     }
+}
+
+    
+   
