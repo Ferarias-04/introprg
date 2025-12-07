@@ -63,7 +63,7 @@
     
     public class Distribuidor {
         public static void main(String[] args) {
-    
+
         System.out.println("Introduïu texts (INTRO per finalitzar)");
         String text = Entrada.readLine();
 
@@ -71,13 +71,14 @@
         String consonantsTrobades = "";
         String nombresTrobats = "";
         String simbolsTrobats = "";
-        
+
         while (!text.isEmpty()) {
 
             for (int i = 0; i < text.length(); i++) {
-                char c = text.charAt(i);
 
-              
+                // Convertir sempre a minúscula (evita duplicats B/b)
+                char c = Character.toLowerCase(text.charAt(i));
+                // VOCALS
                 if (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
                     c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
                     c == 'u' || c == 'ú' || c == 'ü') {
@@ -95,12 +96,13 @@
                     }
                 }
 
-             
+                // CONSONANT
                 else if (Character.isLetter(c)) {
 
-                    boolean esVocal = (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
-                                       c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
-                                       c == 'u' || c == 'ú' || c == 'ü');
+                    boolean esVocal =
+                        (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
+                         c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
+                         c == 'u' || c == 'ú' || c == 'ü');
 
                     if (!esVocal) {
 
@@ -118,6 +120,8 @@
                     }
                 }
 
+
+                // NOMBRES
                 else if (Character.isDigit(c)) {
 
                     boolean jaExisteix = false;
@@ -132,9 +136,11 @@
                         nombresTrobats = nombresTrobats + c;
                     }
                 }
-                else {
 
-                    if (c != ' ') {  // ignorem espais
+                // SÍMBOLS
+                else {
+                    if (c != ' ') {
+
                         boolean jaExisteix = false;
 
                         for (int k = 0; k < simbolsTrobats.length(); k++) {
@@ -150,7 +156,7 @@
                 }
             }
 
-            text = Entrada.readLine(); // llegir nova línia
+            text = Entrada.readLine();  // Llegir nova línia
         }
 
         System.out.println("Vocals: " + vocalsTrobades.toUpperCase());
@@ -160,5 +166,3 @@
     }
 }
 
-    
-   
