@@ -164,9 +164,13 @@
         for (int i = 0; i < consonantsTrobades.length(); i++) {
             consonantsSortida += Character.toUpperCase(consonantsTrobades.charAt(i));
         }
-
-        System.out.println("Vocals: " + vocalsSortida);
-        System.out.println("Consonants: " + consonantsSortida);
+        //imprimir només si hi ha contingut
+        if (!vocalsSortida.isEmpty()) {
+            System.out.println("Vocals: " + vocalsSortida);
+        }
+        if (!consonantsSortida.isEmpty()) {
+            System.out.println("Consonants: " + consonantsSortida);
+        }
 
         if (!nombresTrobats.isEmpty()) {
             System.out.println("Nombres: " + nombresTrobats);
