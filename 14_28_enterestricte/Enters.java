@@ -1,6 +1,6 @@
 /* Fernanda Arias 7/12/2025 Activitat 14_28 farem un programa que vagi demanant texts fins rebre la cadena buida, per cada text indicarà si correspon o no a un nombre enter escrit amb dígits.*/
 
-    public class Enter {
+    public class Enters {
         public static void main(String[] args) {
         
         System.out.println("Introdueix els texts a analitzar:");
