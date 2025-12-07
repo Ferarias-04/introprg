@@ -76,10 +76,10 @@
 
             for (int i = 0; i < text.length(); i++) {
 
-                // normalitzar sempre a minúscula
+                // Normalitzar sempre a minúscula
                 char c = Character.toLowerCase(text.charAt(i));
 
-                // VOCALS 
+                // VOCALS
                 boolean esVocal =
                         (c == 'à' || c == 'a' || c == 'è' || c == 'e' || c == 'é' ||
                          c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' ||
@@ -100,7 +100,7 @@
                     }
                 }
 
-                // CONSONANTS (qualsevol lletra que no és vocal)
+                // CONSONANTS (qualsevol lletra no vocal)
                 else if (Character.isLetter(c)) {
 
                     boolean jaExisteix = false;
@@ -116,7 +116,7 @@
                     }
                 }
 
-                // NOMBRES (sense repetir)
+                // NOMBRES
                 else if (Character.isDigit(c)) {
 
                     boolean jaExisteix = false;
@@ -132,8 +132,8 @@
                     }
                 }
 
-                // SÍMBOLS ÚNICS
-                else if (c != ' ') { // ignorem espais
+                // SÍMBOLS (sense repetir)
+                else if (c != ' ') {
 
                     boolean jaExisteix = false;
 
@@ -152,9 +152,21 @@
             text = Entrada.readLine();
         }
 
-        // SORTIDA FINAL
-        System.out.println("Vocals: " + vocalsTrobades.toUpperCase());
-        System.out.println("Consonants: " + consonantsTrobades.toUpperCase());
+        // SORTIDA: convertir a majúscules caràcter a caràcter
+        // (evita el problema de ß → SS)
+
+        String vocalsSortida = "";
+        for (int i = 0; i < vocalsTrobades.length(); i++) {
+            vocalsSortida += Character.toUpperCase(vocalsTrobades.charAt(i));
+        }
+
+        String consonantsSortida = "";
+        for (int i = 0; i < consonantsTrobades.length(); i++) {
+            consonantsSortida += Character.toUpperCase(consonantsTrobades.charAt(i));
+        }
+
+        System.out.println("Vocals: " + vocalsSortida);
+        System.out.println("Consonants: " + consonantsSortida);
         System.out.println("Nombres: " + nombresTrobats);
         System.out.println("Símbols: " + simbolsTrobats);
     }
