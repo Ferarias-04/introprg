@@ -16,8 +16,20 @@
             char c = text.charAt(i);
            
             if (c == 'à' || c == 'a' || c == 'è'|| c == 'e' || c == 'é' || c == 'i' || c == 'ï' || c == 'ò' || c == 'o' || c == 'ó' || c == 'u' || c == 'ú' || c == 'ü' ) {
-                vocalsTrobades = vocalsTrobades + c;
-            } else if (Character.isLetter(c) && c != 'à' && c != 'a' && c != 'è'&& c != 'e' && c != 'é' && c != 'i' && c != 'ï' && c != 'ò' && c != 'o' && c != 'ó' && c != 'u' && c != 'ú' && c != 'ü') {
+                boolean jaExisteix = false;
+                for (int k = 0; k < vocalsTrobades.length(); k++) {
+                    if (vocalsTrobades.charAt(k) == c) {
+                        jaExisteix = true;
+                    }
+                }
+
+                // si no hi era, afegir-la
+                if (!jaExisteix) {
+                    vocalsTrobades = vocalsTrobades + c;
+                }
+            }
+
+             else if (Character.isLetter(c) && c != 'à' && c != 'a' && c != 'è'&& c != 'e' && c != 'é' && c != 'i' && c != 'ï' && c != 'ò' && c != 'o' && c != 'ó' && c != 'u' && c != 'ú' && c != 'ü') {
             
                 consonantsTrobades = consonantsTrobades + c;
             } else if (Character.isDigit(c)) {
