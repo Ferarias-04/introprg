@@ -35,7 +35,7 @@
             System.out.println("bé");
             //ultim = text.charAt(text.length() -1);
             int pos = text.length() -1;
-            while (pos >= 0 && text.charAt(pos) == ' ') {
+            while (pos >= 0 && !Character.isLetter(text.charAt(pos))) {
                 pos --;
             }
             if (pos < 0) {
