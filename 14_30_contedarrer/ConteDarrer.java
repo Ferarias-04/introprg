@@ -5,28 +5,29 @@
         
         System.out.println("Introdueix texts (enter sol per finalitzar)");
         String text = Entrada.readLine();
-        
+
         // Primer text
         if (text.isEmpty()) {
             System.out.println("Adéu");
             return;
         }
 
-        // Trobar l’última lletra del primer text
+        // Trobar última lletra del primer text
         int pos = text.length() - 1;
-        while (pos >= 0 && !Character.isLetter(text.charAt(pos))) {
-            pos--;
-        }
-        if (pos < 0) { 
+        while (pos >= 0 && !Character.isLetter(text.charAt(pos))) pos--;
+
+        if (pos < 0) {
             System.out.println("Adéu");
             return;
         }
 
         char ultim = text.charAt(pos);
+
+        // llegir segon text abans d'entrar al bucle
         text = Entrada.readLine();
-        // Bucle principal
+
         while (true) {
-            
+
             if (text.isEmpty()) {
                 System.out.println("Adéu");
                 return;
@@ -34,7 +35,7 @@
 
             boolean trobat = false;
 
-            // Buscar si el text conté la lletra ultim
+            // Cercar la lletra ultim
             for (int i = 0; i < text.length(); i++) {
                 char c = text.charAt(i);
                 if (Character.toLowerCase(c) == Character.toLowerCase(ultim)) {
@@ -48,14 +49,12 @@
                 return;
             }
 
-            // Si sí s’ha trobat → imprimir “bé”
+            // si tot bé imprimir bé
             System.out.println("bé");
 
-            // Actualitzar ultim a l'última lletra del text actual
+            // Actualitzar ultim
             pos = text.length() - 1;
-            while (pos >= 0 && !Character.isLetter(text.charAt(pos))) {
-                pos--;
-            }
+            while (pos >= 0 && !Character.isLetter(text.charAt(pos))) pos--;
 
             if (pos < 0) {
                 System.out.println("Adéu");
@@ -63,6 +62,9 @@
             }
 
             ultim = text.charAt(pos);
+
+            // llegir el seguent text
+            text = Entrada.readLine();
         }
     }
 }
