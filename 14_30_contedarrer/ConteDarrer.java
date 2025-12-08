@@ -33,7 +33,16 @@
             }
             //si tot bé, actualitzem l'últim caràcter
             System.out.println("bé");
-            ultim = text.charAt(text.length() -1);
+            //ultim = text.charAt(text.length() -1);
+            int pos = text.length() -1;
+            while (pos >= 0 && text.charAt(pos) == ' ') {
+                pos --;
+            }
+            if (pos < 0) {
+                System.out.println("Adéu");
+                return;
+            }
+            ultim = text.charAt(pos);
         }
         
         
