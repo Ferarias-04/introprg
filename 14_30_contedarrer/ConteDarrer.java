@@ -6,37 +6,55 @@
         System.out.println("Introdueix texts (enter sol per finalitzar)");
         String text = Entrada.readLine();
         
-        //primer text
+        // primer text
         if (text.isEmpty()) {
             System.out.println("Adéu");
             return;
         }
-        char ultim = text.charAt(text.length() -1);
+
+        // obtenir l’última lletra del primer text
+        int pos = text.length() - 1;
+        while (pos >= 0 && !Character.isLetter(text.charAt(pos))) {
+            pos--;
+        }
+        if (pos < 0) { // si no hi ha cap lletra
+            System.out.println("Adéu");
+            return;
+        }
+        char ultim = text.charAt(pos);
+        
         while (true) {
             text = Entrada.readLine();
-            //si es buit finalitza
+            
+            // si es buit posem adéu
             if (text.isEmpty()) {
                 System.out.println("Adéu");
                 return;
             }
+            
             boolean trobat = false;
+            
+            // cercar si el text conté la lletra 'ultim' (ignorant majúscules)
             for (int i = 0; i < text.length(); i++) {
-            char c = text.charAt(i);
-            if (Character.toLowerCase(c) == Character.toLowerCase(ultim)) {
-                trobat = true;
-                break;
+                char c = text.charAt(i);
+                if (Character.toLowerCase(c) == Character.toLowerCase(ultim)) {
+                    trobat = true;
+                    break;
+                }
             }
-         }
+            
             if (!trobat) {
                 System.out.println("Adéu");
                 return;
             }
-            //si tot bé, actualitzem l'últim caràcter
+            
+            // si tot està bé imprimir bé
             System.out.println("bé");
-            //ultim = text.charAt(text.length() -1);
-            int pos = text.length() -1;
+            
+            // actualitzar l’última lletra del nou text
+            pos = text.length() - 1;
             while (pos >= 0 && !Character.isLetter(text.charAt(pos))) {
-                pos --;
+                pos--;
             }
             if (pos < 0) {
                 System.out.println("Adéu");
@@ -44,7 +62,6 @@
             }
             ultim = text.charAt(pos);
         }
-        
-        
-        }
     }
+}
+
