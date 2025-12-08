@@ -23,11 +23,10 @@
         }
 
         char ultim = text.charAt(pos);
-
+        text = Entrada.readLine();
         // Bucle principal
         while (true) {
-            text = Entrada.readLine();
-
+            
             if (text.isEmpty()) {
                 System.out.println("Adéu");
                 return;
