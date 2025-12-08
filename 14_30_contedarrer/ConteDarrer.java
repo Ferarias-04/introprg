@@ -31,6 +31,8 @@
                 System.out.println("Adéu");
                 return;
             }
+            //si tot bé, actualitzem l'últim caràcter
+            System.out.println("bé");
             ultim = text.charAt(text.length() -1);
         }
         
