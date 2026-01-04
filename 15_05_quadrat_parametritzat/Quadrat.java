@@ -8,7 +8,7 @@
            if (costat < 1) {
                 return;
            }
-                dibuixaLinia(costat);
+                dibuixaQuadrat(costat);
         }
         public static void dibuixaQuadrat(int costat) {
             for (int i = 0; i < costat; i++) {
