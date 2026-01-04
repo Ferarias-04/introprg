@@ -8,9 +8,12 @@
            if (costat < 1) {
                 return;
            }
-           for (int i = 0; i < costat; i++) {
                 dibuixaLinia(costat);
-           } 
+        }
+        public static void dibuixaQuadrat(int costat) {
+            for (int i = 0; i < costat; i++) {
+                dibuixaLinia(costat);
+            }
         }
         public static void dibuixaLinia(int columnes) {
             for (int columna = 0; columna < columnes; columna++) {
