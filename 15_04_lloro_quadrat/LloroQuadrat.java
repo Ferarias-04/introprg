@@ -9,7 +9,7 @@
                 
                 if (paraula.equals("dibuixa quadrat")) {
                     dibuixaQuadrat();
-                } if (paraula.equals("dibuixa rectangle")) {
+                } else if (paraula.equals("dibuixa rectangle")) {
                     dibuixaRectangle();
                 } else {                  
                     System.out.println("El lloro repeteix: " + paraula);
