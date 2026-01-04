@@ -17,6 +17,7 @@
                 System.out.println("El lloro espera paraula:");
                 paraula = Entrada.readLine();
             }
+            System.out.println("Adéu");
         }
         public static void dibuixaQuadrat() {           
                 for (int linia = 0; linia < 5; linia++) {
