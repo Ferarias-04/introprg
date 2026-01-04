@@ -35,7 +35,7 @@
             }
         }
         public static void dibuixaLiniaRectangle() {
-            for (int columna = 0; columna < 7; columna++) {
+            for (int columna = 0; columna < 10; columna++) {
                 System.out.print(" X");
             }
             System.out.println();
