@@ -6,7 +6,7 @@
             System.out.println("text?");
             String text = Entrada.readLine();
             
-            System.out.println("inci?");
+            System.out.println("inici?");
             int inici = Integer.parseInt(Entrada.readLine());
             
              System.out.println("final?");
