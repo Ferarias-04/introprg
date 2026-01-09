@@ -14,7 +14,7 @@
                 
                 //punts abans
                 //calcula quants punts he de posar davant (i darrera) per a que la linia quedi centrada
-                int punts = (mida - linia -1) *2;
+                int punts = (mida - linia -1) *2 +1;
                 for (int i = 0; i < punts; i++) {
                     System.out.print(".");
                 }
@@ -39,4 +39,4 @@
         }
     }
     
-    /* la linia  int punts = (mida - linia -1) *2; calcula el nombre de punts que s'han d'imprimir abans i després de les lletres en cada linia de la piràmide per tal de centrar-la correctament. A mesura que baixem, n'hi ha menys perquè la piràmide es va fent més ampla*/
+    /* la linia  int punts = (mida - linia -1) *2 +1; calcula el nombre de punts que s'han d'imprimir abans i després de les lletres en cada linia de la piràmide per tal de centrar-la correctament. A mesura que baixem, n'hi ha menys perquè la piràmide es va fent més ampla*/
