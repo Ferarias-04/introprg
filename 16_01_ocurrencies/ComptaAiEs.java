@@ -3,7 +3,7 @@
     public class ComptaAiEs {
         public static void main(String[] args) {
         
-            System.out.println("Introdueix un text:");
+            System.out.println("Introdueix un text");
             String entrada = Entrada.readLine();
             
             comptaLletra(entrada, 'a');
