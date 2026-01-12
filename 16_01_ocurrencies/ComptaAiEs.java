@@ -33,7 +33,7 @@
                 }
             }
             if (comptador1 > comptador2) {
-                System.out.println("Hi ha més '" + lletra1 + "' que '" + lletra2 + "'s");
+                System.out.println("Hi ha més '" + lletra1 + "'s que '" + lletra2 + "'s");
             } else if (comptador1 < comptador2) {
                 System.out.println("Hi ha menys '" + lletra1 + "'s que '" + lletra2 + "'s");
             } else {
