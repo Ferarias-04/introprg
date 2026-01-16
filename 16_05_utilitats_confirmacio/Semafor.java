@@ -16,7 +16,10 @@
                     System.out.println("corre!");
                 } else if (color.equalsIgnoreCase("vermell")) {
                     System.out.println("espera");
+                } else {
+                    System.out.println("ves a l'oculista");
                 }
+                
             } else {
                 System.out.println("No pots fer servir aquest programa sense supervisió");
             }
