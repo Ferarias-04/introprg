@@ -17,8 +17,6 @@
                     if (UtilitatsConfirmacio.respostaABoolean(resposta)) {
                         System.out.println("Adéu");
                         sortir = true;
-                    } else {
-                        //System.out.println();
                     }
                 } else {
                     char primer = text.charAt(0);
@@ -30,7 +28,7 @@
                         if (comptador < 10) {
                              System.out.println(" " + " " + comptador + ": \"" + text + "\"");
                         } else {
-                             System.out.println(comptador + ": \"" + text + "\"");
+                             System.out.println(" " + comptador + ": \"" + text + "\"");
                         }
                         
                     }
