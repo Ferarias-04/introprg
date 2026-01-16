@@ -18,7 +18,7 @@
                         System.out.println("Adéu");
                         sortir = true;
                     } else {
-                        System.out.println();
+                        //System.out.println();
                     }
                 } else {
                     char primer = text.charAt(0);
