@@ -26,7 +26,13 @@
                     
                     if (UtilString.esVocal(primer) || UtilString.esVocal(ultim)) {
                         comptador++;
-                        System.out.println(" " + " " + comptador + ": \"" + text + "\""); 
+                        
+                        if (comptador < 10) {
+                             System.out.println(" " + " " + comptador + ": \"" + text + "\"");
+                        } else {
+                             System.out.println("  " + comptador + ": \"" + text + "\"");
+                        }
+                        
                     }
                 }
             }
