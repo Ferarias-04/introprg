@@ -11,7 +11,7 @@
                 String color = Entrada.readLine();
                 
                 if (color.equalsIgnoreCase("verd")) {
-                    System.out.println("Passa");
+                    System.out.println("passa");
                 } else if (color.equalsIgnoreCase("groc")) {
                     System.out.println("corre!");
                 } else if (color.equalsIgnoreCase("vermell")) {
