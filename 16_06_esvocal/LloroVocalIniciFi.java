@@ -28,9 +28,9 @@
                         comptador++;
                         
                         if (comptador < 10) {
-                             System.out.println(" " + " " + comptador + ": \"" + text + "\"");
+                             System.out.println(" " + comptador + ": \"" + text + "\"");
                         } else {
-                             System.out.println("  " + comptador + ": \"" + text + "\"");
+                             System.out.println(comptador + ": \"" + text + "\"");
                         }
                         
                     }
