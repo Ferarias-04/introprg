@@ -21,8 +21,8 @@
                         System.out.println();
                     }
                 } else {
-                    char primer = Character.toLowerCase(text.charAt(0));
-                    char ultim = Character.toLowerCase(text.charAt(text.length() -1));
+                    char primer = text.charAt(0);
+                    char ultim = text.charAt(text.length() -1);
                     
                     if (UtilString.esVocal(primer) || UtilString.esVocal(ultim)) {
                         comptador++;
