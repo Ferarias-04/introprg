@@ -11,7 +11,6 @@
                 String text = Entrada.readLine();
                 
                 if (text.isBlank()) {
-                    System.out.println();
                     System.out.println("Sortir?");
                     String resposta = Entrada.readLine();
                     
