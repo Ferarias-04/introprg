@@ -15,7 +15,7 @@
                 } else if (color.equalsIgnoreCase("groc")) {
                     System.out.println("corre!");
                 } else if (color.equalsIgnoreCase("vermell")) {
-                    System.out.println("para");
+                    System.out.println("espera");
                 }
             } else {
                 System.out.println("No pots fer servir aquest programa sense supervisió");
