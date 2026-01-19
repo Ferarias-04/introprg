@@ -1,4 +1,4 @@
-
+/*Fernanda Arias 19/01/2026 activitat 16_09, en aquest arxiu es comproven diferents mòduls, com ara si es vocal, si son lletres, afegir espais..*/
     public class UtilString {
     
     //Retorna true si c és una vocal catalana en minúscula
