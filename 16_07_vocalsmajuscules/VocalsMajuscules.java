@@ -5,7 +5,7 @@
         
             System.out.println("Text?");
             String text = Entrada.readLine();
-            
+            text = text.toLowerCase();
             String resultat = majusculitzaVocals(text);
             System.out.println(resultat);
         }
