@@ -29,7 +29,7 @@
                 }
 
                 //espacios se mantienen
-                if (c == ' ') {
+                if (Character.isWhitespace(c)) {
                     resultat = resultat + c;
 
                 //letras: vocal -> minúscula, no vocal -> mayúscula
