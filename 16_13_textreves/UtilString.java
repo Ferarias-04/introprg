@@ -43,7 +43,7 @@
             }
             return resultat;
         }
-        public static String invertix(String text) {
+        public static String inverteix(String text) {
             String resultat = "";
             
             for (int i = text.length() -1; i >= 0; i--) {

@@ -7,7 +7,7 @@
         System.out.println("Text?");
         String text = Entrada.readLine();
 
-        String invertit = UtilString.invertix(text);
+        String invertit = UtilString.inverteix(text);
         String resultat = UtilString.cometeja(invertit);
 
         System.out.println(resultat);
