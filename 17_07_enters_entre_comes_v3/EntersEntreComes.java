@@ -3,7 +3,7 @@
     public class EntersEntreComes {
         public static void main(String[] args) {
 
-        System.out.println("Quants valors vols introduir?");
+        System.out.println("Quants?");
         int quantitat = Integer.parseInt(Entrada.readLine());
 
         int[] numeros = new int[quantitat];
