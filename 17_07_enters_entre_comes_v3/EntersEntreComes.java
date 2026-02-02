@@ -7,21 +7,22 @@
         int quantitat = Integer.parseInt(Entrada.readLine());
 
         if (quantitat <= 0) {
-            System.out.println();
-        } else {
-            int[] numeros = new int[quantitat];
-
-            for (int i = 0; i < numeros.length; i++) {
-                System.out.println("Valor " + (i + 1) + "?");
-                numeros[i] = Integer.parseInt(Entrada.readLine());
-            }
-
-            System.out.print(numeros[0]);
-            for (int i = 1; i < numeros.length; i++) {
-                System.out.print(", " + numeros[i]);
-            }
-            System.out.println();
+            System.out.println("Res a fer");
+            return;
         }
+
+        int[] numeros = new int[quantitat];
+
+        for (int i = 0; i < numeros.length; i++) {
+            System.out.println("Valor " + (i + 1) + "?");
+            numeros[i] = Integer.parseInt(Entrada.readLine());
+        }
+
+        System.out.print(numeros[0]);
+        for (int i = 1; i < numeros.length; i++) {
+            System.out.print(", " + numeros[i]);
+        }
+        System.out.println();
     }
 }
 
