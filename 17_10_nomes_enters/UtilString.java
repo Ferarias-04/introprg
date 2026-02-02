@@ -55,22 +55,30 @@
         return resultat;
     }
     public static boolean esEnter(String text) {
-        if (text == null || text.length() == 0) {
+    if (text == null || text.length() == 0) {
+        return false;
+    }
+
+    int i = 0;
+
+    // Acceptem signe + o -
+    if (text.charAt(0) == '-' || text.charAt(0) == '+') {
+        if (text.length() == 1) {
+            return false; // només "+" o "-" no és enter
+        }
+        i = 1;
+    }
+
+    while (i < text.length()) {
+        char c = text.charAt(i);
+        if (c < '0' || c > '9') {
             return false;
         }
+        i++;
+    }
 
-        int i = 0;
-        if (text.charAt(0) == '-') {
-            if (text.length() == 1) return false;
-            i = 1;
-        }
-
-        while (i < text.length()) {
-            char c = text.charAt(i);
-            if (c < '0' || c > '9') return false;
-            i++;
-        }
-        return true;
+    return true;
 }
+
 
     }
