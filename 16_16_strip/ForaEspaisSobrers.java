@@ -13,7 +13,7 @@
             }
 
             String resultat = UtilString.normalitzaBlancs(text);
-            System.out.println("El lloro respon: \"" + resultat + "\"");
+            System.out.println("El lloro respon \"" + resultat + "\"");
         }
     }
 }
