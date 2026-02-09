@@ -7,7 +7,7 @@
             System.out.println("El lloro espera un text");
             String text = Entrada.readLine();
 
-            if (text.isBlank()) {
+            if (text.length() == 0) {
                 System.out.println("El lloro s'acomiada atentament");
                 break;
             }
