@@ -9,10 +9,12 @@ El programa EsEnter farà pràcticament el mateix que l'antic Enters, amb les se
         while (true) {
             String text = Entrada.readLine();
 
-            if (text.equals("Adéu")) {
+            if (text == null) {
+                System.out.println("Adéu");
                 break;
             }
-            if (text.length() == 0) {
+            if (text.equals("Adéu") || text.length() == 0) {
+                System.out.println("Adéu");
                 break;
             }
 
