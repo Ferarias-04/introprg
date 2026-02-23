@@ -35,11 +35,11 @@
         if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
             if (tauler[fila][columna] == '·') {
                 tauler[fila][columna] = 'X';
+                System.out.println("Posició ocupada");
             }
         }
 
         // tornem a mostrar el tauler
-        System.out.println("Posició ocupada");
         System.out.println("La posició final del taulell:");
         mostraFila(tauler[0]);     // mostra la línia 0
         mostraFila(tauler[1]);     // mostra la línia 1
