@@ -39,7 +39,7 @@
         }
 
         // tornem a mostrar el tauler
-        System.out.println("Posició ocupada");
+        System.out.println("La posició final del taulell: ");
         mostraFila(tauler[0]);     // mostra la línia 0
         mostraFila(tauler[1]);     // mostra la línia 1
         mostraFila(tauler[2]);     // mostra la línia 2
