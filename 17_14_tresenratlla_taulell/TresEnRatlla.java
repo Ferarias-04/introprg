@@ -31,20 +31,13 @@
         System.out.println("Columna del següent moviment?");
         int columna = Integer.parseInt(Entrada.readLine());
 
-        // marquem el nou moviment
-       // if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
-         //   if (tauler[fila][columna] == '·') {
-           //     tauler[fila][columna] = 'X';
-             //   //System.out.println("Posició ocupada");
-           // }
-      //  }
-            // marquem el nou moviment
-            if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
-                if (tauler[fila][columna] == '·') {
-                    tauler[fila][columna] = 'X';
-                } else {
+        // validar DESPUÉS de leer fila y columna
+        if (fila < 0 || fila > 2 || columna < 0 || columna > 2) {
+            System.out.println("Coordenades incorrectes");
+        } else if (tauler[fila][columna] != '·') {
                 System.out.println("Posició ocupada");
-             }
+        } else {
+            tauler[fila][columna] = 'X';
         }
 
         // tornem a mostrar el tauler
