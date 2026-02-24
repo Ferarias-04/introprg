@@ -35,7 +35,7 @@
         if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
             if (tauler[fila][columna] == '·') {
                 tauler[fila][columna] = 'X';
-                System.out.println("Posició ocupada");
+                //System.out.println("Posició ocupada");
             }
         }
 
