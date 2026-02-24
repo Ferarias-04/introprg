@@ -32,11 +32,19 @@
         int columna = Integer.parseInt(Entrada.readLine());
 
         // marquem el nou moviment
-        if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
-            if (tauler[fila][columna] == '·') {
-                tauler[fila][columna] = 'X';
-                //System.out.println("Posició ocupada");
-            }
+       // if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
+         //   if (tauler[fila][columna] == '·') {
+           //     tauler[fila][columna] = 'X';
+             //   //System.out.println("Posició ocupada");
+           // }
+      //  }
+            // marquem el nou moviment
+            if (fila >= 0 && fila <= 2 && columna >= 0 && columna <= 2) {
+                if (tauler[fila][columna] == '·') {
+                    tauler[fila][columna] = 'X';
+                } else {
+                System.out.println("Posició ocupada");
+             }
         }
 
         // tornem a mostrar el tauler
