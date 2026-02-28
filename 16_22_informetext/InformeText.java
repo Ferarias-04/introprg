@@ -8,7 +8,7 @@ public class InformeText {
 
         // si el text és buit, no podem fer l'informe
         if (text.isEmpty()) {
-            return;
+            System.out.println("Cadena buida");
         }
 
         // calculem totes les estadístiques usant les funcions de UtilString
