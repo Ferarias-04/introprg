@@ -1,6 +1,6 @@
 /* Fernanda Arias 23/02/26, 17_17 - Programa que representa dígits (1, 2, 3) en format ASCII art i els substitueix per la seva xifra corresponent */
 
-public class DigiArt {
+public class DigitArt {
     public static char[][] construeix1() {
         return new char[][] {
             {'·', '·', '·', '·', '·'},
