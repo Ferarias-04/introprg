@@ -26,14 +26,14 @@ public class UtilTaula {
     }
 
     public static String formatNum(int num) {
-        String s = "" + num;
-        String resultat = "";
-        for (int i = s.length(); i < 10; i++) {
-            resultat += " ";
-        }
-        resultat += s;
-        return resultat;
+    String s = "" + num;
+    String resultat = "";
+    for (int i = s.length(); i < 10; i++) {
+        resultat += " ";
     }
+    resultat += s;
+    return resultat;
+  }
 
     public static String taulaToString(int[][] taula) {
     String resultat = "";
@@ -42,7 +42,7 @@ public class UtilTaula {
             resultat += formatNum(taula[i][j]);
         }
         if (i < taula.length - 1) {
-            resultat += "\n";  // no afegim \n a l'última fila
+            resultat += "\n";
         }
     }
     return resultat;
