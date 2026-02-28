@@ -20,7 +20,7 @@ public class MostraInterval {
         System.out.println("final?");
         String fiStr = Entrada.readLine();
         if (!UtilString.esEnter(fiStr)) {
-            System.out.println("error");
+            System.out.println("ERROR: \"" + fiStr + "\" no és un enter vàlid");
             return;
         }
 
