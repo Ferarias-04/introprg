@@ -13,7 +13,7 @@ public class MostraInterval {
         System.out.println("inici?");
         String iniciStr = Entrada.readLine();
         if (!UtilString.esEnter(iniciStr)) {
-            System.out.println("error");
+            System.out.println("ERROR: \"" + iniciStr + "\" no és un enter vàlid");
             return;
         }
 
