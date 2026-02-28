@@ -1,0 +1,37 @@
+/* Fernanda Arias 28/02/26, 17_17, biblioteca d'utilitats per manipular taules de caràcters i enters*/
+
+public class UtilTaula {
+    public static char[][] substitueix(char[][] taula, char inici, char fi) {
+        int files = taula.length;
+        int cols = taula[0].length;
+        char[][] resultat = new char[files][cols];
+        for (int i = 0; i < files; i++) {
+            for (int j = 0; j < cols; j++) {
+                if (taula[i][j] == inici) {
+                    resultat[i][j] = fi;
+                } else {
+                    resultat[i][j] = taula[i][j];
+                }
+            }
+        }
+        return resultat;
+    }
+    public static void inicialitzaTaula(int[][] taula, int valor) {
+        for (int i = 0; i < taula.length; i++) {
+            for (int j = 0; j < taula[0].length; j++) {
+                taula[i][j] = valor;
+            }
+        }
+    }
+
+    public static String taulaToString(int[][] taula) {
+        String resultat = "";
+        for (int i = 0; i < taula.length; i++) {
+            for (int j = 0; j < taula[i].length; j++) {
+                resultat += String.format("%10d", taula[i][j]);
+            }
+            resultat += "\n";
+        }
+        return resultat;
+    }
+}
