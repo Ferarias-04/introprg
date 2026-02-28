@@ -7,7 +7,7 @@ public class InformeText {
         String text = Entrada.readLine();
 
         // si el text és buit, no podem fer l'informe
-        if (text.isEmpty()) {
+        if (text.isBlank()) {
             System.out.println("Cadena buida");
         }
 
