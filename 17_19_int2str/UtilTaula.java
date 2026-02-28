@@ -39,14 +39,12 @@ public class UtilTaula {
     String resultat = "";
     for (int i = 0; i < taula.length; i++) {
         for (int j = 0; j < taula[i].length; j++) {
-            if (j == 0) {
-                resultat += "" + taula[i][j];  // primer element sense espais
-            } else {
-                resultat += formatNum(taula[i][j]);
-            }
+            resultat += formatNum(taula[i][j]);
         }
-        resultat += "\n";
+        if (i < taula.length - 1) {
+            resultat += "\n";  // no afegim \n a l'última fila
+        }
     }
     return resultat;
-}
+    }
 }
