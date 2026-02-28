@@ -2,10 +2,16 @@
 public class InformeText {
     public static void main(String[] args) {
 
+        // demanem el text a l'usuari
         System.out.println("Text?");
         String text = Entrada.readLine();
-        
-        //calculem totes les estadístiques usant les funcions de UtilString
+
+        // si el text és buit, no podem fer l'informe
+        if (text.isEmpty()) {
+            return;
+        }
+
+        // calculem totes les estadístiques usant les funcions de UtilString
         int totalCaracters = text.length();
         int lletresMajuscules = UtilString.numLletresMajuscules(text);
         int lletresMinuscules = UtilString.numLletresMinuscules(text);
@@ -16,9 +22,11 @@ public class InformeText {
         int digits = UtilString.numDigits(text);
         int altres = totalCaracters - totalLletres - digits;
 
-        // mostrem cada estadística amb el seu percentatge respecte el total
+        // mostrem el títol de l'informe
         System.out.println("Informe");
         System.out.println("=======");
+
+        // mostrem cada estadística amb el seu percentatge respecte el total
         System.out.printf("lletres en majúscules: %d (%.2f%%)%n",
                 lletresMajuscules, 100.0 * lletresMajuscules / totalCaracters);
         System.out.printf("lletres en minúscules: %d (%.2f%%)%n",
@@ -35,6 +43,8 @@ public class InformeText {
                 digits, 100.0 * digits / totalCaracters);
         System.out.printf("altres caràcters: %d (%.2f%%)%n",
                 altres, 100.0 * altres / totalCaracters);
+
+        // el total de caràcters no té percentatge ja que és sempre el 100%
         System.out.printf("total caràcters: %d%n", totalCaracters);
     }
 }
