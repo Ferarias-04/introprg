@@ -319,5 +319,36 @@ public static String copiaCas(String text, String model) {
     }
     return resultat;
 }
+// inverteix l'ordre de les lletres i dígits, mantenint els altres caràcters al seu lloc
+public static String inverteixLletres(String text) {
+    // primer creem un string només amb les lletres i dígits
+    String lletresIdigits = "";
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLetterOrDigit(c)) {
+            lletresIdigits += c;
+        }
+    }
+
+    // invertim aquest string
+    String invertit = "";
+    for (int i = lletresIdigits.length() - 1; i >= 0; i--) {
+        invertit += lletresIdigits.charAt(i);
+    }
+
+    // reconstruïm el resultat substituint cada lletra/dígit pel de l'invertit
+    String resultat = "";
+    int indexInvertit = 0;
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLetterOrDigit(c)) {
+            resultat += invertit.charAt(indexInvertit);
+            indexInvertit++;
+        } else {
+            resultat += c;
+        }
+    }
+    return resultat;
+}
 
     }
