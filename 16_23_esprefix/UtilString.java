@@ -154,7 +154,7 @@
     return count;
 }
    // elimina els espais del principi i del final del text
-    public static String eliminaEspaisExtrems(String text) {
+public static String normalitzaBlancs(String text) {
     int inici = 0;
     int fi = text.length() - 1;
     while (inici <= fi && text.charAt(inici) == ' ') {
@@ -170,8 +170,8 @@
     return resultat;
 }
 
-    // normalitza un string: passa a minúscules i elimina accents catalans
-    public static String normalitzaText(String text) {
+// normalitza un string: passa a minúscules i elimina accents catalans
+public static String normalitzaText(String text) {
     String resultat = "";
     String accentuades = "àèéíïòóúüçÀÈÉÍÏÒÓÚÜÇ";
     String normals     = "aeeiioouucaeeiioounc";
@@ -192,19 +192,17 @@
     return resultat;
 }
 
-    // retorna cert quan text comença amb prefix, considerant si ha de ser o no estricte
-    public static boolean esPrefix(String prefix, String text, boolean estricte) {
+// retorna cert quan text comença amb prefix, considerant si ha de ser o no estricte
+public static boolean esPrefix(String prefix, String text, boolean estricte) {
     if (estricte) {
-        // comparació estricta: el text ha de començar exactament amb el prefix
         if (prefix.length() > text.length()) return false;
         for (int i = 0; i < prefix.length(); i++) {
             if (prefix.charAt(i) != text.charAt(i)) return false;
         }
         return true;
     } else {
-        // comparació laxa: ignorem espais extrems, majúscules/minúscules i accents
-        String prefixNorm = normalitzaText(eliminaEspaisExtrems(prefix));
-        String textNorm = normalitzaText(eliminaEspaisExtrems(text));
+        String prefixNorm = normalitzaText(normalitzaBlancs(prefix));
+        String textNorm = normalitzaText(normalitzaBlancs(text));
         if (prefixNorm.length() > textNorm.length()) return false;
         for (int i = 0; i < prefixNorm.length(); i++) {
             if (prefixNorm.charAt(i) != textNorm.charAt(i)) return false;
@@ -213,10 +211,10 @@
     }
 }
 
-    // equival a esPrefix(prefix, text, true)
-    public static boolean esPrefix(String prefix, String text) {
+// equival a esPrefix(prefix, text, true)
+public static boolean esPrefix(String prefix, String text) {
     return esPrefix(prefix, text, true);
-    }
+}
 
 
     }
