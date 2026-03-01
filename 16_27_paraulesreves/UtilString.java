@@ -289,28 +289,28 @@ public static boolean esSubstring(String substring, String text) {
 }
 
 
-/// copia el patró de majúscules/minúscules del model al text
 public static String copiaCas(String text, String model) {
     String resultat = "";
     int indexModel = 0;
     for (int i = 0; i < text.length(); i++) {
         char c = text.charAt(i);
         if (Character.isLetter(c)) {
-            while (indexModel < model.length() && !Character.isLetter(model.charAt(indexModel))) {
+            // busquem la següent lletra amb cas (majúscula o minúscula) al model
+            while (indexModel < model.length() && 
+                   (!Character.isLetter(model.charAt(indexModel)) ||
+                    (!Character.isUpperCase(model.charAt(indexModel)) && 
+                     !Character.isLowerCase(model.charAt(indexModel))))) {
                 indexModel++;
             }
             if (indexModel < model.length()) {
-                char modelChar = model.charAt(indexModel);
-                if (Character.isUpperCase(modelChar)) {
+                if (Character.isUpperCase(model.charAt(indexModel))) {
                     resultat += Character.toUpperCase(c);
-                } else if (Character.isLowerCase(modelChar)) {
-                    resultat += Character.toLowerCase(c);
                 } else {
-                    // el caràcter del model és una lletra però sense cas (ex: CJK), deixem tal com està
-                    resultat += c;
+                    resultat += Character.toLowerCase(c);
                 }
                 indexModel++;
             } else {
+                // no hi ha més lletres amb cas al model, deixem tal com està
                 resultat += c;
             }
         } else {
@@ -319,6 +319,5 @@ public static String copiaCas(String text, String model) {
     }
     return resultat;
 }
-
 
     }
