@@ -153,19 +153,25 @@
     }
     return count;
 }
-   // elimina els espais del principi i del final del text
+// elimina els espais del principi i del final, i redueix els espais interns a un sol espai
 public static String normalitzaBlancs(String text) {
-    int inici = 0;
-    int fi = text.length() - 1;
-    while (inici <= fi && text.charAt(inici) == ' ') {
-        inici++;
-    }
-    while (fi >= inici && text.charAt(fi) == ' ') {
-        fi--;
-    }
     String resultat = "";
-    for (int i = inici; i <= fi; i++) {
-        resultat += text.charAt(i);
+    boolean espaiAnterior = true; // true per ignorar espais inicials
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (c == ' ') {
+            if (!espaiAnterior) {
+                resultat += c;
+                espaiAnterior = true;
+            }
+        } else {
+            resultat += c;
+            espaiAnterior = false;
+        }
+    }
+    // elimina l'espai final si n'hi ha
+    if (resultat.length() > 0 && resultat.charAt(resultat.length() - 1) == ' ') {
+        resultat = resultat.substring(0, resultat.length() - 1);
     }
     return resultat;
 }
