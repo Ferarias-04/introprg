@@ -153,8 +153,8 @@
     }
     return count;
 }
-    // elimina els espais del principi i del final del text
-public static String eliminaEspaisExtrems(String text) {
+   // elimina els espais del principi i del final del text
+    public static String eliminaEspaisExtrems(String text) {
     int inici = 0;
     int fi = text.length() - 1;
     while (inici <= fi && text.charAt(inici) == ' ') {
@@ -170,11 +170,11 @@ public static String eliminaEspaisExtrems(String text) {
     return resultat;
 }
 
-// normalitza un string: passa a minúscules i elimina accents catalans
-public static String normalitza(String text) {
+    // normalitza un string: passa a minúscules i elimina accents catalans
+    public static String normalitzaText(String text) {
     String resultat = "";
     String accentuades = "àèéíïòóúüçÀÈÉÍÏÒÓÚÜÇ";
-    String normals     = "aeeiioouucAEEIIOOUUC";
+    String normals     = "aeeiioouucaeeiioounc";
     for (int i = 0; i < text.length(); i++) {
         char c = Character.toLowerCase(text.charAt(i));
         boolean trobat = false;
@@ -195,14 +195,16 @@ public static String normalitza(String text) {
     // retorna cert quan text comença amb prefix, considerant si ha de ser o no estricte
     public static boolean esPrefix(String prefix, String text, boolean estricte) {
     if (estricte) {
+        // comparació estricta: el text ha de començar exactament amb el prefix
         if (prefix.length() > text.length()) return false;
         for (int i = 0; i < prefix.length(); i++) {
             if (prefix.charAt(i) != text.charAt(i)) return false;
         }
         return true;
     } else {
-        String prefixNorm = normalitza(eliminaEspaisExtrems(prefix));
-        String textNorm = normalitza(eliminaEspaisExtrems(text));
+        // comparació laxa: ignorem espais extrems, majúscules/minúscules i accents
+        String prefixNorm = normalitzaText(eliminaEspaisExtrems(prefix));
+        String textNorm = normalitzaText(eliminaEspaisExtrems(text));
         if (prefixNorm.length() > textNorm.length()) return false;
         for (int i = 0; i < prefixNorm.length(); i++) {
             if (prefixNorm.charAt(i) != textNorm.charAt(i)) return false;
@@ -214,7 +216,7 @@ public static String normalitza(String text) {
     // equival a esPrefix(prefix, text, true)
     public static boolean esPrefix(String prefix, String text) {
     return esPrefix(prefix, text, true);
-}
+    }
 
 
     }
