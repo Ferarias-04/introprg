@@ -18,7 +18,7 @@ public class Mostrat {
 
     public static void main(String[] args) throws IOException {
 
-        String cami = "/tmp";
+        String cami = "/tmpprgte";
 
         FileReader fileReader = new FileReader(cami);
 
