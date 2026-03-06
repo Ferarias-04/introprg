@@ -11,6 +11,12 @@
                 vocal = true;
             } else if (c == 'ò' || c == 'ò' || c == 'ó' || c == 'ú' || c == 'ü') {
                 vocal = true;
+            } else if (c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U'){
+                vocal = true;
+            } else if (c == 'À' || c == 'È' || c == 'É' || c == 'Í' || c == 'Ï') {
+                vocal = true;
+            } else if (c == 'Ò' || c == 'Ó' || c == 'Ú' || c == 'Ü') {
+                vocal = true;
             }
             
             return vocal;
