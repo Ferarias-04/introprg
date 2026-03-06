@@ -79,6 +79,185 @@
 
     return true;
 }
+    public static String cadenaContinua(String text, int nombre) {
+    String resultat = "";
+    for (int i = 0; i < nombre; i++) {
+        resultat += text.charAt(i % text.length());
+    }
+    return resultat;
+}
+    public static String intervalString(String text, int inici, int fi) {
+    if (inici < 0) inici = 0;
+    if (inici > text.length() - 1) inici = text.length() - 1;
+    if (fi < 0) fi = 0;
+    if (fi > text.length() - 1) fi = text.length() - 1;
 
+    String resultat = "";
+    if (inici <= fi) {
+        for (int i = inici; i <= fi; i++) {
+            resultat += text.charAt(i);
+        }
+    } else {
+        for (int i = inici; i >= fi; i--) {
+            resultat += text.charAt(i);
+        }
+    }
+    return resultat;
+}
+    public static int numDigits(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        if (Character.isDigit(text.charAt(i))) count++;
+    }
+    return count;
+}
+
+    public static int numVocalsMajuscules(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isUpperCase(c) && esVocal(Character.toLowerCase(c))) count++;
+    }
+    return count;
+}
+
+    public static int numVocalsMinuscules(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLowerCase(c) && esVocal(c)) count++;
+    }
+    return count;
+}
+
+    public static int numLletresMajuscules(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        if (Character.isUpperCase(text.charAt(i))) count++;
+    }
+    return count;
+}
+
+    public static int numLletresMinuscules(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        if (Character.isLowerCase(text.charAt(i))) count++;
+    }
+    return count;
+}
+
+    public static int numLletres(String text) {
+    int count = 0;
+    for (int i = 0; i < text.length(); i++) {
+        if (Character.isLetter(text.charAt(i))) count++;
+    }
+    return count;
+}
+// elimina els espais del principi i del final, i redueix els espais interns a un sol espai
+/*public static String normalitzaBlancs(String text) {
+    String resultat = "";
+    boolean espaiAnterior = true; // true per ignorar espais inicials
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (c == ' ') {
+            if (!espaiAnterior) {
+                resultat += c;
+                espaiAnterior = true;
+            }
+        } else {
+            resultat += c;
+            espaiAnterior = false;
+        }
+    }
+    // elimina l'espai final si n'hi ha
+    if (resultat.length() > 0 && resultat.charAt(resultat.length() - 1) == ' ') {
+        resultat = resultat.substring(0, resultat.length() - 1);
+    }
+    return resultat;
+}*/
+
+// normalitza un string: passa a minúscules i elimina accents catalans
+public static String normalitzaText(String text) {
+    String resultat = "";
+    String accentuades = "àèéíïòóúüçÀÈÉÍÏÒÓÚÜÇ";
+    String normals     = "aeeiioouucaeeiioounc";
+    for (int i = 0; i < text.length(); i++) {
+        char c = Character.toLowerCase(text.charAt(i));
+        boolean trobat = false;
+        for (int j = 0; j < accentuades.length(); j++) {
+            if (c == Character.toLowerCase(accentuades.charAt(j))) {
+                resultat += normals.charAt(j % (accentuades.length() / 2));
+                trobat = true;
+                break;
+            }
+        }
+        if (!trobat) {
+            resultat += c;
+        }
+    }
+    return resultat;
+}
+
+public static String copiaCas(String text, String model) {
+    String resultat = "";
+    int indexModel = 0;
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLetter(c)) {
+            // busquem la següent lletra amb cas (majúscula o minúscula) al model
+            while (indexModel < model.length() && 
+                   (!Character.isLetter(model.charAt(indexModel)) ||
+                    (!Character.isUpperCase(model.charAt(indexModel)) && 
+                     !Character.isLowerCase(model.charAt(indexModel))))) {
+                indexModel++;
+            }
+            if (indexModel < model.length()) {
+                if (Character.isUpperCase(model.charAt(indexModel))) {
+                    resultat += Character.toUpperCase(c);
+                } else {
+                    resultat += Character.toLowerCase(c);
+                }
+                indexModel++;
+            } else {
+                // no hi ha més lletres amb cas al model, deixem tal com està
+                resultat += c;
+            }
+        } else {
+            resultat += c;
+        }
+    }
+    return resultat;
+}
+// inverteix l'ordre de les lletres i dígits, mantenint els altres caràcters al seu lloc
+public static String inverteixLletres(String text) {
+    // primer creem un string només amb les lletres i dígits
+    String lletresIdigits = "";
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLetterOrDigit(c)) {
+            lletresIdigits += c;
+        }
+    }
+
+    // invertim aquest string
+    String invertit = "";
+    for (int i = lletresIdigits.length() - 1; i >= 0; i--) {
+        invertit += lletresIdigits.charAt(i);
+    }
+
+    // reconstruïm el resultat substituint cada lletra/dígit pel de l'invertit
+    String resultat = "";
+    int indexInvertit = 0;
+    for (int i = 0; i < text.length(); i++) {
+        char c = text.charAt(i);
+        if (Character.isLetterOrDigit(c)) {
+            resultat += invertit.charAt(indexInvertit);
+            indexInvertit++;
+        } else {
+            resultat += c;
+        }
+    }
+    return resultat;
+}
 
     }
