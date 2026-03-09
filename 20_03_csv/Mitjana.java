@@ -11,7 +11,7 @@
         if (args.length > 0 && UtilString.esNumeric(args[0])) {
             numExamens = Integer.parseInt(UtilString.eliminarEspais(args[0]));
         }
-        System.out.println("Mitjana de notes dels " + numExamens + " exàmens");
+        System.out.println("Càlcul de la mitjana de notes per " + numExamens + " exàmens");
         
         BufferedReader br = new BufferedReader(new FileReader("notes.csv"));
         br.readLine();
