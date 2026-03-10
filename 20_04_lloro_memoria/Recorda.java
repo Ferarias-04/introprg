@@ -28,7 +28,7 @@ public class Recorda {
             if (!text.isEmpty()) {
                 bw.write(text);
                 bw.newLine();
-                System.out.println("El lloro registra " + text);
+                System.out.println("El lloro registra: " + text);
             }
             System.out.println("El lloro pregunta paraula:");
             text = Entrada.readLine();
