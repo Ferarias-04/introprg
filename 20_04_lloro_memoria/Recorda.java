@@ -44,7 +44,7 @@ public class Recorda {
             System.out.println("El lloro no recorda res");
         }
         while(linia != null) {
-            System.out.println("El lloro recorda " + linia);
+            System.out.println("El lloro recorda: " + linia);
             linia = br.readLine();
         }
         fr.close();
