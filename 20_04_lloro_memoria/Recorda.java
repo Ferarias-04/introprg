@@ -41,7 +41,7 @@ public class Recorda {
         BufferedReader br = new BufferedReader(fr);
         String linia = br.readLine();
         while(linia != null) {
-            System.out.println("El lloro recorda " + linia);
+            System.out.println("El lloro recorda: " + linia);
             linia = br.readLine();
         }
         fr.close();
