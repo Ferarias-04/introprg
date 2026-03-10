@@ -43,6 +43,7 @@ public class Recorda {
         while(linia != null) {
             System.out.println("El lloro recorda: " + linia);
             linia = br.readLine();
+            System.out.println("Adéu");
         }
         fr.close();
         br.close();
