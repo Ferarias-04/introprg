@@ -7,7 +7,6 @@
 */
 
 import java.io.*;
-
 public class Recorda {
     public static void main(String[] args) throws IOException {
 
@@ -15,6 +14,7 @@ public class Recorda {
         processaEntrada(cami);
         System.out.println("D'acord");
         mostraRecords(cami);
+        System.out.println("Adéu");
     }
     public static void processaEntrada(String cami) throws IOException {
         System.out.println("El lloro pregunta paraula:");
@@ -28,7 +28,7 @@ public class Recorda {
             if (!text.isEmpty()) {
                 bw.write(text);
                 bw.newLine();
-                System.out.println("El lloro registra: " + text);
+                System.out.println("El lloro registra " + text);
             }
             System.out.println("El lloro pregunta paraula:");
             text = Entrada.readLine();
@@ -40,11 +40,13 @@ public class Recorda {
         FileReader fr = new FileReader(cami);
         BufferedReader br = new BufferedReader(fr);
         String linia = br.readLine();
+        if (linia == null) {
+            System.out.println("El lloro no recorda res");
+        }
         while(linia != null) {
-            System.out.println("El lloro recorda: " + linia);
+            System.out.println("El lloro recorda " + linia);
             linia = br.readLine();
         }
-        System.out.println("Adéu");
         fr.close();
         br.close();
     }
