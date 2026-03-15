@@ -4,12 +4,12 @@
     El resultat amb els canvis aplicats s'escriuen en un tercer fitxer.
 */
 
-    import java.io.*;
+   import java.io.*;
 
 public class Traduccio {
 
     public static String tradueixLinia(String linia, String fitxerTraduccio) throws IOException {
-        //contar líneas válidas
+        // Primera lectura: contar líneas válidas
         BufferedReader reader = new BufferedReader(new FileReader(fitxerTraduccio));
         int numLinies = 0;
         String lineaCSV;
@@ -18,18 +18,18 @@ public class Traduccio {
         }
         reader.close();
 
-        //tamaño exacto del array 
+        // Ahora ya sabemos el tamaño exacto
         String[] clausVistes = new String[numLinies];
         int numClaus = 0;
 
-        //mirar las líneas
+        // Segunda lectura: procesar las líneas
         reader = new BufferedReader(new FileReader(fitxerTraduccio));
         while ((lineaCSV = reader.readLine()) != null) {
             String[] parts = lineaCSV.split(",");
             if (parts.length != 2) continue;
 
-            String clau = parts[0];
-            String valor = parts[1];
+            String clau = UtilString.eliminarEspais(parts[0]);
+            String valor = UtilString.eliminarEspais(parts[1]);
 
             boolean jaVista = false;
             for (int i = 0; i < numClaus; i++) {
@@ -63,10 +63,10 @@ public class Traduccio {
     }
 
     public static void main(String[] args) throws IOException {
-    if (args.length != 3) {
-        System.out.println("Cal especificar els fitxers origen, traduccio i destinació");
-        return;
+        if (args.length != 3) {
+            System.out.println("Cal especificar els fitxers origen, traduccio i destinació");
+            return;
+        }
+        tradueix(args[0], args[1], args[2]);
     }
-    tradueix(args[0], args[1], args[2]);
-}
 }
