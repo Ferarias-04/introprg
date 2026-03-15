@@ -63,6 +63,10 @@ public class Traduccio {
     }
 
     public static void main(String[] args) throws IOException {
-        tradueix(args[0], args[1], args[2]);
+    if (args.length != 3) {
+        System.out.println("Ús: java Traduccio <origen> <traduccio> <destinacio>");
+        return;
     }
+    tradueix(args[0], args[1], args[2]);
+}
 }
