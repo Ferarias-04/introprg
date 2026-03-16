@@ -17,7 +17,7 @@ public class ConsultaNota {
     int[][] notes = carregaNotes(nomFitxer, alumnes.length, proves.length);
 
     while (true) {
-        System.out.print("Alumne: ");
+        System.out.print("Alumne:");
         String nomAlumne = Entrada.readLine();
         if (nomAlumne.equals("")) break;
 
