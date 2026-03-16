@@ -22,7 +22,7 @@ public class ConsultaNota {
                           UtilString.eliminarEspais(partsCapcalera[1]).length() > 0;
 
     if (capcalera == null || !capcaleraValida) {
-        System.out.println("Error: fitxer de notes no vàlid.");
+        System.out.println("El fitxer notes.csv no es vàlid");
         return;
     }
 
