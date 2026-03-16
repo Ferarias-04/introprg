@@ -39,6 +39,7 @@ public class ConsultaNota {
 
         System.out.println("Nota: " + notes[fila][col]);
     }
+    System.out.println("Arreveure");
 }
 
     public static String[] carregaAlumnes(String nomFitxer) throws IOException {
