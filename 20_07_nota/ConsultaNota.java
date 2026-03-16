@@ -18,10 +18,11 @@ public class ConsultaNota {
 
     String[] partsCapcalera = capcalera.split(",");
     boolean capcaleraValida = partsCapcalera.length >= 2 && 
-                          UtilString.eliminarEspais(partsCapcalera[0]).equals("alumne");
+                          UtilString.eliminarEspais(partsCapcalera[0]).equals("alumne") &&
+                          UtilString.eliminarEspais(partsCapcalera[1]).length() > 0;
 
     if (capcalera == null || !capcaleraValida) {
-        System.out.println("El fitxer notes.csv no es vàlid");
+        System.out.println("Error: fitxer de notes no vàlid.");
         return;
     }
 
