@@ -32,9 +32,9 @@ public class ConsultaNota {
         if (nomProva.equals("")) break;
 
         int col = columnaProva(nomProva, proves);
-        if (col == -1) {
-            System.out.println("Prova no trobada.");
-            continue;
+            if (col == -1) {
+                System.out.println("Prova \"" + nomProva + "\" no disponible");
+                continue;
         }
 
         int nota = notes[fila][col];
