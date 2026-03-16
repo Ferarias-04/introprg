@@ -138,22 +138,22 @@ public class ConsultaNota {
     }
 
     public static int filaAlumne(String nomAlumne, String[] alumnes) {
-        String nomNorm = UtilString.normalitzaText(nomAlumne);
-        for (int i = 0; i < alumnes.length; i++) {
-            if (UtilString.normalitzaText(alumnes[i]).equals(nomNorm)) {
-                return i;
-            }
+    String nomNorm = UtilString.normalitzaText(UtilString.eliminarEspais(nomAlumne));
+    for (int i = 0; i < alumnes.length; i++) {
+        if (UtilString.normalitzaText(UtilString.eliminarEspais(alumnes[i])).equals(nomNorm)) {
+            return i;
         }
-        return -1;
+    }
+    return -1;
     }
 
     public static int columnaProva(String nomProva, String[] proves) {
-        String provaNorm = UtilString.normalitzaText(nomProva);
-        for (int i = 0; i < proves.length; i++) {
-            if (UtilString.normalitzaText(proves[i]).equals(provaNorm)) {
-                return i;
-            }
+    String provaNorm = UtilString.normalitzaText(UtilString.eliminarEspais(nomProva));
+    for (int i = 0; i < proves.length; i++) {
+        if (UtilString.normalitzaText(UtilString.eliminarEspais(proves[i])).equals(provaNorm)) {
+            return i;
         }
-        return -1;
+    }
+    return -1;
     }
 }
