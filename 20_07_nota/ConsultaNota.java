@@ -22,10 +22,10 @@ public class ConsultaNota {
         if (nomAlumne.equals("")) break;
 
         int fila = filaAlumne(nomAlumne, alumnes);
-        if (fila == -1) {
-            System.out.println("Alumne no trobat.");
-            continue;
-        }
+            if (fila == -1) {
+                System.out.println("Alumne \"" + nomAlumne + "\" no disponible");
+                continue;
+            }
 
         System.out.println("Prova:");
         String nomProva = Entrada.readLine();
