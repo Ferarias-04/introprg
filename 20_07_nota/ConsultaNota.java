@@ -37,8 +37,18 @@ public class ConsultaNota {
             continue;
         }
 
-        System.out.println("Nota: " + notes[fila][col]);
+        int nota = notes[fila][col];
+        if (nota == -1) {
+            System.out.println("No Presentat");
+        } else if (nota == -2) {
+            System.out.println("Nota invàlida");
+        } else if (nota == -3) {
+            System.out.println("Nota no disponible");
+        } else {
+            System.out.println("Nota: " + nota);
+        }
     }
+
     System.out.println("Arreveure");
 }
 
