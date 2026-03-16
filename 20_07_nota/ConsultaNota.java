@@ -16,10 +16,13 @@ public class ConsultaNota {
     String capcalera = br.readLine();
     br.close();
 
-    String capcaleraNorm = UtilString.eliminarEspais(capcalera);
-    if (capcalera == null || !capcaleraNorm.startsWith("alumne,") || capcaleraNorm.split(",").length < 2) {
-    System.out.println("Error: fitxer de notes no vàlid.");
-    return;
+    String[] partsCapcalera = capcalera.split(",");
+    boolean capcaleraValida = partsCapcalera.length >= 2 && 
+                          UtilString.eliminarEspais(partsCapcalera[0]).equals("alumne");
+
+    if (capcalera == null || !capcaleraValida) {
+        System.out.println("Error: fitxer de notes no vàlid.");
+        return;
     }
 
     String[] alumnes = carregaAlumnes(nomFitxer);
