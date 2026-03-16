@@ -12,6 +12,15 @@ public class ConsultaNota {
     public static void main(String[] args) throws IOException {
     String nomFitxer = "notes.csv";
 
+    BufferedReader br = new BufferedReader(new FileReader(nomFitxer));
+    String capcalera = br.readLine();
+    br.close();
+
+    if (capcalera == null || !capcalera.startsWith("alumne,") || capcalera.split(",").length < 2) {
+        System.out.println("Error: fitxer de notes no vàlid.");
+        return;
+    }
+
     String[] alumnes = carregaAlumnes(nomFitxer);
     String[] proves = carregaProves(nomFitxer);
     int[][] notes = carregaNotes(nomFitxer, alumnes.length, proves.length);
@@ -22,19 +31,19 @@ public class ConsultaNota {
         if (nomAlumne.equals("")) break;
 
         int fila = filaAlumne(nomAlumne, alumnes);
-            if (fila == -1) {
-                System.out.println("Alumne \"" + nomAlumne + "\" no disponible");
-                continue;
-            }
+        if (fila == -1) {
+            System.out.println("Alumne \"" + nomAlumne + "\" no disponible");
+            continue;
+        }
 
         System.out.println("Prova:");
         String nomProva = Entrada.readLine();
         if (nomProva.equals("")) break;
 
         int col = columnaProva(nomProva, proves);
-            if (col == -1) {
-                System.out.println("Prova \"" + nomProva + "\" no disponible");
-                continue;
+        if (col == -1) {
+            System.out.println("Prova \"" + nomProva + "\" no disponible");
+            continue;
         }
 
         int nota = notes[fila][col];
