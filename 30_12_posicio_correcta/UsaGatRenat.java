@@ -1,5 +1,6 @@
 /*
-    Fernanda Arias 18/03/2026
+    Fernanda Arias 2/04/2026
+    30_12
     Usa la classe GatRenat amb accessors
 */
 
