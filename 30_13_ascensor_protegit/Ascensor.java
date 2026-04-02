@@ -1,5 +1,5 @@
 /*
-    Fernanda Arias 18/03/2026
+    Fernanda Arias 2/04/2026
     30_13
     Classe Ascensor amb propietats privades i accessors
 */
