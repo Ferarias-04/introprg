@@ -24,6 +24,8 @@ public class GatRenat {
     public static GatRenat getInstancia(int vides) {
         if (instancia == null) {
             instancia = new GatRenat(vides, "estirat");
+        } else {
+            instancia.setVides(vides);
         }
         return instancia;
     }
@@ -40,6 +42,9 @@ public class GatRenat {
     public static GatRenat getInstancia(int vides, String posicio) {
         if (instancia == null) {
             instancia = new GatRenat(vides, posicio);
+        } else {
+            instancia.setVides(vides);
+            instancia.setPosicio(posicio);
         }
         return instancia;
     }
