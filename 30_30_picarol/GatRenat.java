@@ -7,6 +7,13 @@ public class GatRenat {
     private String posicio = "estirat";
     private Picarol picarol = null;
 
+    public GatRenat() {
+    }
+
+    public GatRenat(String posicio) {
+        setPosicio(posicio);
+    }
+
     public String getPosicio() { return posicio; }
 
     public void setPosicio(String posicio) {
