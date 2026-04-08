@@ -1,6 +1,7 @@
 /*
     Fernanda Arias 7/4/2026
     Classe Menjar
+    Descriu el que está menjant i mostra per pantalla.
 */
 
 class Menjar {
@@ -14,5 +15,7 @@ class Menjar {
         }
         System.out.println("Neix Menjar(\"" + this.nom + "\")");
     }
-    public String toString() { return nom; }
+    public String toString() {
+     return nom;
+    }
 }
