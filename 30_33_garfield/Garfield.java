@@ -10,31 +10,20 @@ public class Garfield extends Gat {
 
     @Override
     public void setVides(int vides) {
-        if (vides >= 0 && vides <= 9) {
-         super.setVides(vides);
-        }
+        if (vides >= 0 && vides <= 9) super.setVides(vides);
     }
 
     @Override
     public String aixecat() {
-        if (esDret()) {
-        return "passo de fer res";
-        }
-        if (!esAssegut()) {
-        return "passo de fer res";
-        }
+        if (esDret()) return "passo de fer res";
+        if (!esAssegut()) return "passo de fer res";
         setPosicio("dret");
         return "ja m'aixeco";
     }
 
     @Override
     public String estirat() {
-        if (esEstirat()) {
-        return "passo de fer res";
-        }
-        if (!esAssegut()) {
-        return "passo de fer res";
-        }
+        if (esEstirat()) return "passo de fer res";
         setPosicio("estirat");
         return "Bai Maitea, bai";
     }
